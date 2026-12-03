@@ -1,0 +1,26 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\DTOs\AssociateRole;
+
+final class AddPermissionAction extends \CommercetoolsSDK\DTOs\AssociateRole\UpdateAction
+{
+    public const array REQUIRED_FIELDS = [
+        'action',
+        'permission',
+    ];
+
+    protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
+    protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
+
+    public \CommercetoolsSDK\Enums\Permission $permission;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'permission' => is_string($value) ? $this->permission = \CommercetoolsSDK\Enums\Permission::from($value) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
+}

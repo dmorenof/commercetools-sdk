@@ -1,0 +1,360 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\Resources\ByProjectKey\Orders;
+
+final class Edits extends \CommercetoolsSDK\Client
+{
+    private const array GET = [
+        'method' => 'GET',
+        'path' => '/{projectKey}/orders/edits',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'view_order_edits:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            400 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            401 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            403 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            404 => null,
+            500 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            502 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            503 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+        ],
+        'errorResponses' => [
+            400 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            401 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            403 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            404 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            500 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            502 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            503 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Order\\EditPagedQuery\\Response',
+        'responseHeaders' => [
+            200 => [
+                'X-DEPRECATION-NOTICE' => [
+                    'type' => 'string',
+                ],
+            ],
+        ],
+        'querySerialization' => [
+            '/^var[.][a-zA-Z0-9]+$/' => 'multi',
+            'expand' => 'multi',
+            'sort' => 'multi',
+            'where' => 'multi',
+        ],
+    ];
+
+    /**
+     * Query OrderEdits
+     *
+     * Retrieves OrderEdits in the Project.
+     */
+    public function get(string $projectKey, ?\CommercetoolsSDK\GetParams\ByProjectKey\Orders\Edits $params = null): \CommercetoolsSDK\DTOs\Order\EditPagedQuery\Response
+    {
+        /** @var \CommercetoolsSDK\DTOs\Order\EditPagedQuery\Response $result */
+        $result = $this->executeArguments(self::operation(self::GET), path: ['projectKey' => $projectKey], parameters: $params);
+        return $result;
+    }
+
+    private const array HEAD = [
+        'method' => 'HEAD',
+        'path' => '/{projectKey}/orders/edits',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'view_order_edits:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            404 => null,
+        ],
+        'errorResponses' => [
+            404 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+        ],
+        'querySerialization' => [
+            'where' => 'multi',
+        ],
+    ];
+
+    /**
+     * Check if OrderEdit exists by Query Predicate
+     *
+     * Checks if one or more OrderEdits exist for the provided query predicate. Returns a `200` status if any OrderEdits match the query predicate, or a `404` status otherwise.
+     */
+    public function head(string $projectKey, ?\CommercetoolsSDK\HeadParams\ByProjectKey\Orders\Edits $params = null): void
+    {
+        $this->executeArguments(self::operation(self::HEAD), path: ['projectKey' => $projectKey], parameters: $params);
+        return;
+    }
+
+    private const array POST = [
+        'method' => 'POST',
+        'path' => '/{projectKey}/orders/edits',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'manage_order_edits:{projectKey}',
+                ],
+            ],
+        ],
+        'success' => [
+            201,
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Order\\Edit',
+        'responseHeaders' => [
+            201 => [
+                'X-DEPRECATION-NOTICE' => [
+                    'type' => 'string',
+                ],
+            ],
+        ],
+        'querySerialization' => [
+            'expand' => 'multi',
+        ],
+        'requestBody' => [
+            'type' => '\\CommercetoolsSDK\\DTOs\\Order\\EditDraft',
+            'nullable' => false,
+            'required' => true,
+            'rules' => [],
+        ],
+    ];
+
+    /**
+     * Create OrderEdit
+     *
+     * Creates an OrderEdit in the Project.
+     * You can either create multiple Order Edits for an Order and apply them sequentially to an Order, or create multiple Order Edits parallelly (as alternatives to each other) and apply one of them to the Order.
+     *
+     * You can only create an Order Edit if the [InventoryMode](ctp:api:type:InventoryMode) of the Order and its [LineItems](/projects/carts#lineitem) is `None`.
+     */
+    public function post(string $projectKey, \CommercetoolsSDK\PostParams\ByProjectKey\Orders\Edits $params): \CommercetoolsSDK\DTOs\Order\Edit
+    {
+        /** @var \CommercetoolsSDK\DTOs\Order\Edit $result */
+        $result = $this->executeArguments(self::operation(self::POST), path: ['projectKey' => $projectKey], parameters: $params);
+        return $result;
+    }
+
+    private const array DELETE_BY_ID = [
+        'method' => 'DELETE',
+        'path' => '/{projectKey}/orders/edits/{ID}',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'manage_order_edits:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            409 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+        ],
+        'errorResponses' => [
+            409 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Order\\Edit',
+        'querySerialization' => [
+            'expand' => 'multi',
+        ],
+    ];
+
+    /**
+     * Delete OrderEdit by ID
+     *
+     * Deletes an OrderEdit in the Project.
+     */
+    public function deleteByID(\CommercetoolsSDK\PathParams\ByProjectKey\Orders\Edits\ByID $identifier, \CommercetoolsSDK\DeleteParams\ByProjectKey\Orders\Edits\ByID $params): \CommercetoolsSDK\DTOs\Order\Edit
+    {
+        /** @var \CommercetoolsSDK\DTOs\Order\Edit $result */
+        $result = $this->executeArguments(self::operation(self::DELETE_BY_ID), path: $identifier, parameters: $params);
+        return $result;
+    }
+
+    private const array GET_BY_ID = [
+        'method' => 'GET',
+        'path' => '/{projectKey}/orders/edits/{ID}',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'view_order_edits:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            400 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            401 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            403 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            404 => null,
+            500 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            502 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            503 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+        ],
+        'errorResponses' => [
+            400 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            401 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            403 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            404 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            500 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            502 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            503 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Order\\Edit',
+        'responseHeaders' => [
+            200 => [
+                'X-DEPRECATION-NOTICE' => [
+                    'type' => 'string',
+                ],
+            ],
+        ],
+        'querySerialization' => [
+            'expand' => 'multi',
+        ],
+    ];
+
+    /**
+     * Get OrderEdit by ID
+     *
+     * Retrieves an OrderEdit with the provided `id`.
+     */
+    public function getByID(\CommercetoolsSDK\PathParams\ByProjectKey\Orders\Edits\ByID $identifier, ?\CommercetoolsSDK\GetParams\ByProjectKey\Orders\Edits\ByID $params = null): \CommercetoolsSDK\DTOs\Order\Edit
+    {
+        /** @var \CommercetoolsSDK\DTOs\Order\Edit $result */
+        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: $identifier, parameters: $params);
+        return $result;
+    }
+
+    private const array HEAD_BY_ID = [
+        'method' => 'HEAD',
+        'path' => '/{projectKey}/orders/edits/{ID}',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'view_order_edits:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            404 => null,
+        ],
+        'errorResponses' => [
+            404 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+        ],
+    ];
+
+    /**
+     * Check if OrderEdit exists by ID
+     *
+     * Checks if an OrderEdit exists with the provided `id`. Returns a `200` status if the OrderEdit exists, or a `404` status otherwise.
+     */
+    public function headByID(\CommercetoolsSDK\PathParams\ByProjectKey\Orders\Edits\ByID $identifier): void
+    {
+        $this->executeArguments(self::operation(self::HEAD_BY_ID), path: $identifier);
+        return;
+    }
+
+    private const array POST_BY_ID = [
+        'method' => 'POST',
+        'path' => '/{projectKey}/orders/edits/{ID}',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'manage_order_edits:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            409 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+        ],
+        'errorResponses' => [
+            409 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Order\\Edit',
+        'responseHeaders' => [
+            200 => [
+                'X-DEPRECATION-NOTICE' => [
+                    'type' => 'string',
+                ],
+            ],
+        ],
+        'querySerialization' => [
+            'expand' => 'multi',
+        ],
+        'requestBody' => [
+            'type' => '\\CommercetoolsSDK\\DTOs\\Order\\EditUpdate',
+            'nullable' => false,
+            'required' => true,
+            'rules' => [],
+        ],
+    ];
+
+    /**
+     * Update OrderEdit by ID
+     *
+     * Updates an OrderEdit in the Project using one or more [update actions](/api/projects/order-edits#update-actions).
+     */
+    public function postByID(\CommercetoolsSDK\PathParams\ByProjectKey\Orders\Edits\ByID $identifier, \CommercetoolsSDK\PostParams\ByProjectKey\Orders\Edits\ByID $params): \CommercetoolsSDK\DTOs\Order\Edit
+    {
+        /** @var \CommercetoolsSDK\DTOs\Order\Edit $result */
+        $result = $this->executeArguments(self::operation(self::POST_BY_ID), path: $identifier, parameters: $params);
+        return $result;
+    }
+}

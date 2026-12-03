@@ -1,0 +1,124 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\DTOs\BusinessUnit;
+
+/**
+ * Generic draft type to model those fields all Business Units have in common. The additional fields required for creating a [Company](ctp:api:type:Company) or [Division](ctp:api:type:Division) are represented on [CompanyDraft](ctp:api:type:CompanyDraft) and [DivisionDraft](ctp:api:type:DivisionDraft).
+ */
+final class Draft extends \Dmorenof\SdkRuntime\DTO
+{
+    public const array REQUIRED_FIELDS = [
+        'key',
+        'name',
+        'unitType',
+    ];
+
+    protected const array VALIDATION = [
+        'associates' => [
+            'maxItems' => 2000,
+        ],
+        'key' => [
+            'minLength' => 2,
+            'maxLength' => 256,
+            'pattern' => '^[A-Za-z0-9_-]+$',
+        ],
+    ];
+
+    /**
+     * Addresses used by the Business Unit.
+     */
+    public \CommercetoolsSDK\Collections\BusinessUnit\Draft\AddressesCollection $addresses;
+    public \CommercetoolsSDK\Enums\BusinessUnit\ApprovalRuleMode $approvalRuleMode;
+    public \CommercetoolsSDK\Enums\BusinessUnit\AssociateMode $associateMode;
+    /**
+     * List of members that are part of the Business Unit in specific [roles](ctp:api:type:AssociateRole).
+     */
+    public \CommercetoolsSDK\Collections\BusinessUnit\Draft\AssociatesCollection $associates {
+        set {
+            $this->assigning('associates', $value);
+            $this->associates = $value;
+        }
+    }
+    /**
+     * Indexes of entries in `addresses` to set as billing addresses.
+     * The `billingAddressIds` of the [Customer](ctp:api:type:Customer) will be replaced by these addresses.
+     */
+    public \CommercetoolsSDK\Collections\IntegerCollection $billingAddresses;
+    /**
+     * Email address of the Business Unit.
+     */
+    public string $contactEmail;
+    public \CommercetoolsSDK\DTOs\Custom\FieldsDraft $custom;
+    /**
+     * Customer Groups to assign the Business Unit to.
+     *
+     * They are considered during [line Item price selection](/api/pricing-and-discounts-apis-overview#line-item-price-selection), if provided (non-null).
+     */
+    public \CommercetoolsSDK\Collections\BusinessUnit\Draft\GroupAssignmentsCollection $customerGroupAssignments;
+    /**
+     * Index of the entry in `addresses` to set as the default billing address.
+     */
+    public int $defaultBillingAddress;
+    /**
+     * Index of the entry in `addresses` to set as the default shipping address.
+     */
+    public int $defaultShippingAddress;
+    /**
+     * User-defined unique and immutable identifier for the Business Unit.
+     */
+    public string $key {
+        set {
+            $this->assigning('key', $value);
+            $this->key = $value;
+        }
+    }
+    /**
+     * Name of the Business Unit.
+     */
+    public string $name;
+    /**
+     * Indexes of entries in `addresses` to set as shipping addresses.
+     * The `shippingAddressIds` of the [Customer](ctp:api:type:Customer) will be replaced by these addresses.
+     */
+    public \CommercetoolsSDK\Collections\IntegerCollection $shippingAddresses;
+    /**
+     * Indicates whether the Business Unit can be edited and used in [Orders](/api/projects/orders).
+     */
+    public \CommercetoolsSDK\Enums\BusinessUnit\Draft\StatusEnum $status;
+    public \CommercetoolsSDK\Enums\BusinessUnit\StoreMode $storeMode;
+    /**
+     * Sets the [Stores](ctp:api:type:Store) the Business Unit is associated with. Can only be set when `storeMode` is `Explicit`.
+     * Defaults to empty for [Companies](ctp:api:type:BusinessUnitType) and not set for [Divisions](ctp:api:type:BusinessUnitType).
+     *
+     * If the Business Unit has Stores defined, then all of its [Carts](ctp:api:type:Cart), [Orders](ctp:api:type:Order), [Recurring Orders](ctp:api:type:RecurringOrder), [Quotes](ctp:api:type:Quote), [Quote Requests](ctp:api:type:QuoteRequest), or [Shopping Lists](ctp:api:type:ShoppingList) must belong to one of the Business Unit's Stores.
+     *
+     * If the Business Unit has no Stores, then all of its [Carts](ctp:api:type:Cart), [Orders](ctp:api:type:Order), [Recurring Orders](ctp:api:type:RecurringOrder), [Quotes](ctp:api:type:Quote), [Quote Requests](ctp:api:type:QuoteRequest), or [Shopping Lists](ctp:api:type:ShoppingList) must not belong to any Store.
+     */
+    public \CommercetoolsSDK\Collections\BusinessUnit\Draft\StoresCollection $stores;
+    public \CommercetoolsSDK\Enums\BusinessUnit\Type $unitType;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'addresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->addresses = new \CommercetoolsSDK\Collections\BusinessUnit\Draft\AddressesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Base\Address::class)) : parent::assignMember($name, $value),
+            'approvalRuleMode' => is_string($value) ? $this->approvalRuleMode = \CommercetoolsSDK\Enums\BusinessUnit\ApprovalRuleMode::from($value) : parent::assignMember($name, $value),
+            'associateMode' => is_string($value) ? $this->associateMode = \CommercetoolsSDK\Enums\BusinessUnit\AssociateMode::from($value) : parent::assignMember($name, $value),
+            'associates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->associates = new \CommercetoolsSDK\Collections\BusinessUnit\Draft\AssociatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\AssociateDraft::class)) : parent::assignMember($name, $value),
+            'billingAddresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_int($item)) ? $this->billingAddresses = new \CommercetoolsSDK\Collections\IntegerCollection($value) : parent::assignMember($name, $value),
+            'contactEmail' => is_string($value) ? $this->contactEmail = $value : parent::assignMember($name, $value),
+            'custom' => $value instanceof \stdClass ? $this->custom = new \CommercetoolsSDK\DTOs\Custom\FieldsDraft($value) : parent::assignMember($name, $value),
+            'customerGroupAssignments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->customerGroupAssignments = new \CommercetoolsSDK\Collections\BusinessUnit\Draft\GroupAssignmentsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Customer\GroupAssignmentDraft::class)) : parent::assignMember($name, $value),
+            'defaultBillingAddress' => is_int($value) ? $this->defaultBillingAddress = $value : parent::assignMember($name, $value),
+            'defaultShippingAddress' => is_int($value) ? $this->defaultShippingAddress = $value : parent::assignMember($name, $value),
+            'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
+            'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
+            'shippingAddresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_int($item)) ? $this->shippingAddresses = new \CommercetoolsSDK\Collections\IntegerCollection($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \CommercetoolsSDK\Enums\BusinessUnit\Draft\StatusEnum::from($value) : parent::assignMember($name, $value),
+            'storeMode' => is_string($value) ? $this->storeMode = \CommercetoolsSDK\Enums\BusinessUnit\StoreMode::from($value) : parent::assignMember($name, $value),
+            'unitType' => is_string($value) ? $this->unitType = \CommercetoolsSDK\Enums\BusinessUnit\Type::from($value) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
+}

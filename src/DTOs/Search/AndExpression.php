@@ -1,0 +1,21 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\DTOs\Search;
+
+final class AndExpression extends \Dmorenof\SdkRuntime\DTO
+{
+    public const array REQUIRED_FIELDS = [
+        'and_',
+    ];
+
+    protected const array PROPERTY_MAP = [
+        'and' => 'and_',
+    ];
+    protected const array WIRE_PROPERTY_MAP = [
+        'and_' => 'and',
+    ];
+
+    public \CommercetoolsSDK\Collections\Search\AndExpression\AndCollection $and_;
+}

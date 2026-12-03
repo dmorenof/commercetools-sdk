@@ -1,0 +1,347 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\Resources\ByProjectKey;
+
+final class AttributeGroups extends \CommercetoolsSDK\Client
+{
+    private const array GET = [
+        'method' => 'GET',
+        'path' => '/{projectKey}/attribute-groups',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'view_attribute_groups:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            400 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            401 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            403 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            404 => null,
+            500 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            502 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            503 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+        ],
+        'errorResponses' => [
+            400 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            401 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            403 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            404 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            500 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            502 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            503 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Attribute\\GroupPagedQuery\\Response',
+        'responseHeaders' => [
+            200 => [
+                'X-DEPRECATION-NOTICE' => [
+                    'type' => 'string',
+                ],
+            ],
+        ],
+        'querySerialization' => [
+            '/^var[.][a-zA-Z0-9]+$/' => 'multi',
+            'expand' => 'multi',
+            'sort' => 'multi',
+            'where' => 'multi',
+        ],
+    ];
+
+    /**
+     * Query AttributeGroups
+     */
+    public function get(string $projectKey, ?\CommercetoolsSDK\GetParams\ByProjectKey\AttributeGroups $params = null): \CommercetoolsSDK\DTOs\Attribute\GroupPagedQuery\Response
+    {
+        /** @var \CommercetoolsSDK\DTOs\Attribute\GroupPagedQuery\Response $result */
+        $result = $this->executeArguments(self::operation(self::GET), path: ['projectKey' => $projectKey], parameters: $params);
+        return $result;
+    }
+
+    private const array HEAD = [
+        'method' => 'HEAD',
+        'path' => '/{projectKey}/attribute-groups',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'view_attribute_groups:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            404 => null,
+        ],
+        'errorResponses' => [
+            404 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+        ],
+        'querySerialization' => [
+            'where' => 'multi',
+        ],
+    ];
+
+    /**
+     * Check if AttributeGroup exists by Query Predicate
+     *
+     * Checks if one or more AttributeGroups exist for the provided query predicate. Returns `200` status if any AttributeGroups match the query predicate, or a `404` status otherwise.
+     */
+    public function head(string $projectKey, ?\CommercetoolsSDK\HeadParams\ByProjectKey\AttributeGroups $params = null): void
+    {
+        $this->executeArguments(self::operation(self::HEAD), path: ['projectKey' => $projectKey], parameters: $params);
+        return;
+    }
+
+    private const array POST = [
+        'method' => 'POST',
+        'path' => '/{projectKey}/attribute-groups',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'manage_attribute_groups:{projectKey}',
+                ],
+            ],
+        ],
+        'success' => [
+            201,
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Attribute\\Group',
+        'responseHeaders' => [
+            201 => [
+                'X-DEPRECATION-NOTICE' => [
+                    'type' => 'string',
+                ],
+            ],
+        ],
+        'querySerialization' => [
+            'expand' => 'multi',
+        ],
+        'requestBody' => [
+            'type' => '\\CommercetoolsSDK\\DTOs\\Attribute\\GroupDraft',
+            'nullable' => false,
+            'required' => true,
+            'rules' => [],
+        ],
+    ];
+
+    /**
+     * Create AttributeGroup
+     */
+    public function post(string $projectKey, \CommercetoolsSDK\PostParams\ByProjectKey\AttributeGroups $params): \CommercetoolsSDK\DTOs\Attribute\Group
+    {
+        /** @var \CommercetoolsSDK\DTOs\Attribute\Group $result */
+        $result = $this->executeArguments(self::operation(self::POST), path: ['projectKey' => $projectKey], parameters: $params);
+        return $result;
+    }
+
+    private const array DELETE_BY_ID = [
+        'method' => 'DELETE',
+        'path' => '/{projectKey}/attribute-groups/{ID}',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'manage_attribute_groups:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            409 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+        ],
+        'errorResponses' => [
+            409 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Attribute\\Group',
+        'querySerialization' => [
+            'expand' => 'multi',
+        ],
+    ];
+
+    /**
+     * Delete AttributeGroup by ID
+     */
+    public function deleteByID(\CommercetoolsSDK\PathParams\ByProjectKey\AttributeGroups\ByID $identifier, \CommercetoolsSDK\DeleteParams\ByProjectKey\AttributeGroups\ByID $params): \CommercetoolsSDK\DTOs\Attribute\Group
+    {
+        /** @var \CommercetoolsSDK\DTOs\Attribute\Group $result */
+        $result = $this->executeArguments(self::operation(self::DELETE_BY_ID), path: $identifier, parameters: $params);
+        return $result;
+    }
+
+    private const array GET_BY_ID = [
+        'method' => 'GET',
+        'path' => '/{projectKey}/attribute-groups/{ID}',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'view_attribute_groups:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            400 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            401 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            403 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            404 => null,
+            500 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            502 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            503 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+        ],
+        'errorResponses' => [
+            400 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            401 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            403 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            404 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            500 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            502 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            503 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Attribute\\Group',
+        'responseHeaders' => [
+            200 => [
+                'X-DEPRECATION-NOTICE' => [
+                    'type' => 'string',
+                ],
+            ],
+        ],
+        'querySerialization' => [
+            'expand' => 'multi',
+        ],
+    ];
+
+    /**
+     * Get AttributeGroup by ID
+     */
+    public function getByID(\CommercetoolsSDK\PathParams\ByProjectKey\AttributeGroups\ByID $identifier, ?\CommercetoolsSDK\GetParams\ByProjectKey\AttributeGroups\ByID $params = null): \CommercetoolsSDK\DTOs\Attribute\Group
+    {
+        /** @var \CommercetoolsSDK\DTOs\Attribute\Group $result */
+        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: $identifier, parameters: $params);
+        return $result;
+    }
+
+    private const array HEAD_BY_ID = [
+        'method' => 'HEAD',
+        'path' => '/{projectKey}/attribute-groups/{ID}',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'view_attribute_groups:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            404 => null,
+        ],
+        'errorResponses' => [
+            404 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+        ],
+    ];
+
+    /**
+     * Check if AttributeGroup exists by ID
+     *
+     * Checks if an AttributeGroup exists with the provided `id`. Returns a `200` status if the AttributeGroup exists, or a `404` status otherwise.
+     */
+    public function headByID(\CommercetoolsSDK\PathParams\ByProjectKey\AttributeGroups\ByID $identifier): void
+    {
+        $this->executeArguments(self::operation(self::HEAD_BY_ID), path: $identifier);
+        return;
+    }
+
+    private const array POST_BY_ID = [
+        'method' => 'POST',
+        'path' => '/{projectKey}/attribute-groups/{ID}',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'manage_attribute_groups:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            409 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+        ],
+        'errorResponses' => [
+            409 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Attribute\\Group',
+        'responseHeaders' => [
+            200 => [
+                'X-DEPRECATION-NOTICE' => [
+                    'type' => 'string',
+                ],
+            ],
+        ],
+        'querySerialization' => [
+            'expand' => 'multi',
+        ],
+        'requestBody' => [
+            'type' => '\\CommercetoolsSDK\\DTOs\\Attribute\\GroupUpdate',
+            'nullable' => false,
+            'required' => true,
+            'rules' => [],
+        ],
+    ];
+
+    /**
+     * Update AttributeGroup by ID
+     */
+    public function postByID(\CommercetoolsSDK\PathParams\ByProjectKey\AttributeGroups\ByID $identifier, \CommercetoolsSDK\PostParams\ByProjectKey\AttributeGroups\ByID $params): \CommercetoolsSDK\DTOs\Attribute\Group
+    {
+        /** @var \CommercetoolsSDK\DTOs\Attribute\Group $result */
+        $result = $this->executeArguments(self::operation(self::POST_BY_ID), path: $identifier, parameters: $params);
+        return $result;
+    }
+}

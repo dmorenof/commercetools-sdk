@@ -1,0 +1,300 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\Resources\ByProjectKey\Extensions;
+
+final class KeyKey extends \CommercetoolsSDK\Client
+{
+    private const array DELETE = [
+        'method' => 'DELETE',
+        'path' => '/{projectKey}/extensions/key={key}',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'manage_extensions:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            400 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            401 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            403 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            404 => null,
+            409 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            500 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            502 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            503 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+        ],
+        'errorResponses' => [
+            400 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            401 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            403 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            404 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            409 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            500 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            502 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            503 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Extension',
+        'responseHeaders' => [
+            200 => [
+                'X-DEPRECATION-NOTICE' => [
+                    'type' => 'string',
+                ],
+            ],
+        ],
+    ];
+
+    /**
+     * Delete Extension by Key
+     */
+    public function delete(\CommercetoolsSDK\PathParams\ByProjectKey\Extensions\KeyKey $identifier, \CommercetoolsSDK\DeleteParams\ByProjectKey\Extensions\KeyKey $params): \CommercetoolsSDK\DTOs\Extension
+    {
+        /** @var \CommercetoolsSDK\DTOs\Extension $result */
+        $result = $this->executeArguments(self::operation(self::DELETE), path: $identifier, parameters: $params);
+        return $result;
+    }
+
+    private const array GET = [
+        'method' => 'GET',
+        'path' => '/{projectKey}/extensions/key={key}',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'manage_extensions:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            400 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            401 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            403 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            404 => null,
+            500 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            502 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            503 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+        ],
+        'errorResponses' => [
+            400 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            401 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            403 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            404 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            500 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            502 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            503 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Extension',
+        'responseHeaders' => [
+            200 => [
+                'X-DEPRECATION-NOTICE' => [
+                    'type' => 'string',
+                ],
+            ],
+        ],
+    ];
+
+    /**
+     * Get Extension by Key
+     */
+    public function get(\CommercetoolsSDK\PathParams\ByProjectKey\Extensions\KeyKey $identifier): \CommercetoolsSDK\DTOs\Extension
+    {
+        /** @var \CommercetoolsSDK\DTOs\Extension $result */
+        $result = $this->executeArguments(self::operation(self::GET), path: $identifier);
+        return $result;
+    }
+
+    private const array HEAD = [
+        'method' => 'HEAD',
+        'path' => '/{projectKey}/extensions/key={key}',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'manage_extensions:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            400 => null,
+            401 => null,
+            403 => null,
+            404 => null,
+            500 => null,
+            502 => null,
+            503 => null,
+        ],
+        'errorResponses' => [
+            400 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            401 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            403 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            404 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            500 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            502 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            503 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+        ],
+        'responseHeaders' => [
+            200 => [
+                'X-DEPRECATION-NOTICE' => [
+                    'type' => 'string',
+                ],
+            ],
+        ],
+    ];
+
+    /**
+     * Check if Extension exists by Key
+     *
+     * Checks if an Extension exists with the provided `key`. Returns a `200` status if the Extension exists, or a `404` status otherwise.
+     */
+    public function head(\CommercetoolsSDK\PathParams\ByProjectKey\Extensions\KeyKey $identifier): void
+    {
+        $this->executeArguments(self::operation(self::HEAD), path: $identifier);
+        return;
+    }
+
+    private const array POST = [
+        'method' => 'POST',
+        'path' => '/{projectKey}/extensions/key={key}',
+        'security' => [
+            [
+                'oauth_2_0' => [
+                    'manage_extensions:{projectKey}',
+                ],
+            ],
+        ],
+        'errors' => [
+            400 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            401 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            403 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            404 => null,
+            409 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            500 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            502 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+            503 => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+        ],
+        'errorResponses' => [
+            400 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            401 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            403 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            404 => [
+                'type' => null,
+                'schemaNullable' => false,
+            ],
+            409 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            500 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            502 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+            503 => [
+                'type' => '\\CommercetoolsSDK\\DTOs\\Error\\Response',
+                'schemaNullable' => false,
+            ],
+        ],
+        'responseType' => '\\CommercetoolsSDK\\DTOs\\Extension',
+        'responseHeaders' => [
+            200 => [
+                'X-DEPRECATION-NOTICE' => [
+                    'type' => 'string',
+                ],
+            ],
+        ],
+        'requestBody' => [
+            'type' => '\\CommercetoolsSDK\\DTOs\\Extension\\Update',
+            'nullable' => false,
+            'required' => true,
+            'rules' => [],
+        ],
+    ];
+
+    /**
+     * Update Extension by Key
+     */
+    public function post(\CommercetoolsSDK\PathParams\ByProjectKey\Extensions\KeyKey $identifier, \CommercetoolsSDK\DTOs\Extension\Update $payload): \CommercetoolsSDK\DTOs\Extension
+    {
+        /** @var \CommercetoolsSDK\DTOs\Extension $result */
+        $result = $this->executeBody(self::operation(self::POST), $payload, path: $identifier);
+        return $result;
+    }
+}

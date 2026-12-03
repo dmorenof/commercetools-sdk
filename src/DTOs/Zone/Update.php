@@ -1,0 +1,32 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\DTOs\Zone;
+
+final class Update extends \Dmorenof\SdkRuntime\DTO
+{
+    public const array REQUIRED_FIELDS = [
+        'actions',
+        'version',
+    ];
+
+    /**
+     * Update actions to be performed on the Zone.
+     */
+    public \CommercetoolsSDK\Collections\Zone\Update\ActionsCollection $actions;
+    /**
+     * Expected version of the Zone on which the changes should be applied.
+     * If the expected version does not match the actual version, a [ConcurrentModification](ctp:api:type:ConcurrentModificationError) error will be returned.
+     * Format: int64
+     */
+    public int $version;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'version' => is_int($value) ? $this->version = $value : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
+}

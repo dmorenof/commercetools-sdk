@@ -1,0 +1,24 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\PathParams\ByProjectKey\Carts;
+
+final class CustomerIdCustomerId extends \Dmorenof\SdkRuntime\DTO
+{
+    public const array REQUIRED_FIELDS = [
+        'customerId',
+        'projectKey',
+    ];
+    public const array OPERATION_FIELDS = [
+        'path' => [
+            'customerId' => 'customerId',
+            'projectKey' => 'projectKey',
+        ],
+        'query' => [],
+        'header' => [],
+    ];
+
+    public string $customerId;
+    public string $projectKey;
+}

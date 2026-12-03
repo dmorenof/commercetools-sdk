@@ -1,0 +1,31 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\DTOs\Store;
+
+/**
+ * [KeyReference](ctp:api:type:KeyReference) to a [Store](ctp:api:type:Store).
+ */
+final class KeyReference extends \Dmorenof\SdkRuntime\DTO
+{
+    public const array REQUIRED_FIELDS = [
+        'key',
+        'typeId',
+    ];
+
+    /**
+     * Unique and immutable key of the referenced [Store](ctp:api:type:Store).
+     */
+    public string $key;
+    public \CommercetoolsSDK\Enums\ReferenceTypeId $typeId;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
+            'typeId' => is_string($value) ? $this->typeId = \CommercetoolsSDK\Enums\ReferenceTypeId::from($value) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
+}

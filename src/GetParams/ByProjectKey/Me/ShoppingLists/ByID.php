@@ -1,0 +1,28 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\GetParams\ByProjectKey\Me\ShoppingLists;
+
+final class ByID extends \Dmorenof\SdkRuntime\DTO
+{
+    public const array OPERATION_FIELDS = [
+        'path' => [],
+        'query' => [
+            'expand' => 'expand',
+        ],
+        'header' => [],
+    ];
+
+    protected const array VALIDATION = [
+        'expand' => [
+            'items' => [
+                'type' => 'string',
+                'rules' => [],
+            ],
+        ],
+    ];
+
+    /** @var list<string>|null */
+    public ?array $expand;
+}

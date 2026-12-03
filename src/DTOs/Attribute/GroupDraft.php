@@ -1,0 +1,46 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\DTOs\Attribute;
+
+final class GroupDraft extends \Dmorenof\SdkRuntime\DTO
+{
+    public const array REQUIRED_FIELDS = [
+        'attributes',
+        'name',
+    ];
+
+    protected const array VALIDATION = [
+        'key' => [
+            'minLength' => 2,
+            'maxLength' => 256,
+            'pattern' => '^[A-Za-z0-9_-]+$',
+        ],
+    ];
+
+    /**
+     * [Attributes](ctp:api:type:AttributeDefinition) with unique values.
+     */
+    public \CommercetoolsSDK\Collections\Attribute\Group\AttributesCollection $attributes;
+    public \CommercetoolsSDK\DTOs\LocalizedString $description;
+    /**
+     * User-defined unique identifier for the AttributeGroup.
+     */
+    public string $key {
+        set {
+            $this->assigning('key', $value);
+            $this->key = $value;
+        }
+    }
+    public \CommercetoolsSDK\DTOs\LocalizedString $name;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \CommercetoolsSDK\Collections\Attribute\Group\AttributesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Attribute\Reference::class)) : parent::assignMember($name, $value),
+            'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
+}

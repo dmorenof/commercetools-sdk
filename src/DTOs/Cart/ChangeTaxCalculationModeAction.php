@@ -1,0 +1,23 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\DTOs\Cart;
+
+final class ChangeTaxCalculationModeAction extends \CommercetoolsSDK\DTOs\Cart\UpdateAction
+{
+    public const array REQUIRED_FIELDS = [
+        'action',
+        'taxCalculationMode',
+    ];
+
+    public \CommercetoolsSDK\Enums\TaxCalculationMode $taxCalculationMode;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'taxCalculationMode' => is_string($value) ? $this->taxCalculationMode = \CommercetoolsSDK\Enums\TaxCalculationMode::from($value) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
+}

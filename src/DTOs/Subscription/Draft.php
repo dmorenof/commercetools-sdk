@@ -1,0 +1,59 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\DTOs\Subscription;
+
+/**
+ * Either `messages`, `changes`, or `events` must be set.
+ */
+final class Draft extends \Dmorenof\SdkRuntime\DTO
+{
+    public const array REQUIRED_FIELDS = [
+        'destination',
+    ];
+
+    protected const array VALIDATION = [
+        'key' => [
+            'minLength' => 2,
+            'maxLength' => 256,
+            'pattern' => '^[A-Za-z0-9_-]+$',
+        ],
+    ];
+
+    /**
+     * Changes to be subscribed to.
+     */
+    public \CommercetoolsSDK\Collections\Subscription\ChangesCollection $changes;
+    public \CommercetoolsSDK\DTOs\Destination $destination;
+    /**
+     * Events to be subscribed to.
+     */
+    public \CommercetoolsSDK\Collections\Subscription\EventsCollection $events;
+    public \CommercetoolsSDK\DTOs\Delivery\Format $format;
+    /**
+     * User-defined unique identifier for the Subscription.
+     */
+    public string $key {
+        set {
+            $this->assigning('key', $value);
+            $this->key = $value;
+        }
+    }
+    /**
+     * Messages to be subscribed to.
+     */
+    public \CommercetoolsSDK\Collections\Subscription\MessagesCollection $messages;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'changes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->changes = new \CommercetoolsSDK\Collections\Subscription\ChangesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ChangeSubscription::class)) : parent::assignMember($name, $value),
+            'events' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->events = new \CommercetoolsSDK\Collections\Subscription\EventsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Event\Subscription::class)) : parent::assignMember($name, $value),
+            'format' => $value instanceof \stdClass ? $this->format = new \CommercetoolsSDK\DTOs\Delivery\Format($value) : parent::assignMember($name, $value),
+            'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
+            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \CommercetoolsSDK\Collections\Subscription\MessagesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Message\Subscription::class)) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
+}

@@ -1,0 +1,28 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\DTOs\Product;
+
+/**
+ * Defines the Product Variants that are excluded from a Product Selection with `IndividualExclusion` [ProductSelectionMode](ctp:api:type:ProductSelectionMode). Product Variants not listed remain available in the Product Selection.
+ */
+final class VariantExclusion extends \Dmorenof\SdkRuntime\DTO
+{
+    public const array REQUIRED_FIELDS = [
+        'skus',
+    ];
+
+    /**
+     * Non-empty array of SKUs representing Product Variants to be excluded from the Product Selection with `IndividualExclusion` [ProductSelectionMode](ctp:api:type:ProductSelectionMode).
+     */
+    public \CommercetoolsSDK\Collections\StringCollection $skus;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'skus' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->skus = new \CommercetoolsSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
+}

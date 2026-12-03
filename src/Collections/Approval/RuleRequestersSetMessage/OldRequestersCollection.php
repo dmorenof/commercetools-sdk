@@ -1,0 +1,11 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\Collections\Approval\RuleRequestersSetMessage;
+
+/** @extends \Dmorenof\SdkRuntime\TypedArray<\CommercetoolsSDK\DTOs\Rule\Requester> */
+final class OldRequestersCollection extends \Dmorenof\SdkRuntime\TypedArray
+{
+    protected string $expected_type = \CommercetoolsSDK\DTOs\Rule\Requester::class;
+}

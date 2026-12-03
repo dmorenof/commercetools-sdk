@@ -1,0 +1,41 @@
+<?php
+
+declare(strict_types=1);
+
+namespace CommercetoolsSDK\ByProjectKey\InStore\KeyStoreKey\Products\KeyProductKey;
+
+final class ProductTailoring extends \CommercetoolsSDK\CommercetoolsComposableCommerceAPISDK
+{
+    /** DELETE /{projectKey}/in-store/key={storeKey}/products/key={productKey}/product-tailoring [operationId: delete.by.projectKey.in-store.key={storeKey}.products.key={productKey}.product-tailoring] */
+    /**
+     * Delete ProductTailoring assigned to Product in Store by Product Key
+     *
+     * Generates the [ProductTailoringDeleted](ctp:api:type:ProductTailoringDeletedMessage) Message.
+     */
+    public static function delete(\CommercetoolsSDK\PathParams\ByProjectKey\InStore\KeyStoreKey\Products\KeyProductKey\ProductTailoring $identifier, \CommercetoolsSDK\DeleteParams\ByProjectKey\InStore\KeyStoreKey\Products\KeyProductKey\ProductTailoring $params): \CommercetoolsSDK\DTOs\Product\Tailoring
+    {
+        return self::client()->resource(\CommercetoolsSDK\Resources\ByProjectKey\InStore\KeyStoreKey\Products\KeyProductKey\ProductTailoring::class)->delete($identifier, $params);
+    }
+
+    /** GET /{projectKey}/in-store/key={storeKey}/products/key={productKey}/product-tailoring [operationId: get.by.projectKey.in-store.key={storeKey}.products.key={productKey}.product-tailoring] */
+    /**
+     * Get ProductTailoring assigned to Product in Store by Product Key
+     *
+     * Gets the current or staged representation of a [Product Tailoring](ctp:api:type:ProductTailoring) by its Product key in the specified [Store](ctp:api:type:Store).
+     */
+    public static function get(\CommercetoolsSDK\PathParams\ByProjectKey\InStore\KeyStoreKey\Products\KeyProductKey\ProductTailoring $identifier, ?\CommercetoolsSDK\GetParams\ByProjectKey\InStore\KeyStoreKey\Products\KeyProductKey\ProductTailoring $params = null): \CommercetoolsSDK\DTOs\Product\Tailoring
+    {
+        return self::client()->resource(\CommercetoolsSDK\Resources\ByProjectKey\InStore\KeyStoreKey\Products\KeyProductKey\ProductTailoring::class)->get($identifier, $params);
+    }
+
+    /** POST /{projectKey}/in-store/key={storeKey}/products/key={productKey}/product-tailoring [operationId: post.by.projectKey.in-store.key={storeKey}.products.key={productKey}.product-tailoring] */
+    /**
+     * Update ProductTailoring assigned to Product in Store by Product Key
+     *
+     * Updates the current or staged representation of a [Product Tailoring](ctp:api:type:ProductTailoring) by its Product key in the specified [Store](ctp:api:type:Store).
+     */
+    public static function post(\CommercetoolsSDK\PathParams\ByProjectKey\InStore\KeyStoreKey\Products\KeyProductKey\ProductTailoring $identifier, \CommercetoolsSDK\PostParams\ByProjectKey\InStore\KeyStoreKey\Products\KeyProductKey\ProductTailoring $params): \CommercetoolsSDK\DTOs\Product\Tailoring
+    {
+        return self::client()->resource(\CommercetoolsSDK\Resources\ByProjectKey\InStore\KeyStoreKey\Products\KeyProductKey\ProductTailoring::class)->post($identifier, $params);
+    }
+}
