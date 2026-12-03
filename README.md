@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 [![PHP 8.4+](https://img.shields.io/badge/PHP-8.4%2B-777bb4.svg)](composer.json)
 [![PHPStan level max](https://img.shields.io/badge/PHPStan-level%20max-brightgreen.svg)](phpstan.neon)
-[![Packagist](https://img.shields.io/packagist/v/dmorenof/commercetools-sdk.svg)](https://packagist.org/packages/dmorenof/commercetools-sdk)
+[![Packagist](https://img.shields.io/packagist/v/sdk-generator/commercetools-sdk.svg)](https://packagist.org/packages/sdk-generator/commercetools-sdk)
 
 **The commercetools Composable Commerce API as typed PHP, from its own RAML.**
 
@@ -16,7 +16,7 @@ Products, product projections, categories, carts, orders, payments, customers, d
 - **Generated from a large RAML description.** commercetools publishes its API reference in RAML 1.0 (hundreds of types, traits and resource types); the generator reads it as published, discriminated update actions and messages included.
 - **Polymorphism kept.** RAML `discriminator`s (update actions, messages, price modes...) become discriminated models: the SDK reads each object as its own subtype.
 - **OAuth 2.0 client credentials built in.** Give the API client's id and secret; the runtime fetches, caches and renews the token.
-- **Generated from commercetools' published RAML, never edited by hand.** `src/` is produced by [sdk-generator](https://github.com/dmorenof/sdk-generator) from the RAML 1.0 API reference described in [contract/SOURCE.md](contract/SOURCE.md), on top of the shared [sdk-runtime](https://github.com/dmorenof/sdk-runtime): when the source changes you regenerate, you do not patch.
+- **Generated from commercetools' published RAML, never edited by hand.** `src/` is produced by [sdk-generator](https://github.com/sdk-generator/sdk-generator) from the RAML 1.0 API reference described in [contract/SOURCE.md](contract/SOURCE.md), on top of the shared [sdk-runtime](https://github.com/sdk-generator/sdk-runtime): when the source changes you regenerate, you do not patch.
 - **Typed end to end.** 828 operations and 3555 typed request, answer and model classes. A request is a model whose fields are checked where you assign them (PHP 8.4 property hooks); an answer is a model; a list is a typed collection. PHPStan at the maximum level reports no error on the whole SDK.
 - **One way to fail.** An HTTP answer the contract does not declare as success is an `ApiException` that keeps the raw response and, when the API documents it, the decoded error as a model. Network failures keep their own type.
 - **Production controls included.** PSR-18 HTTP client (Guzzle by default), timeouts (30 s / 10 s by default), retries with `Retry-After`, redirect policy, middleware and per-environment servers, all in one `Configuration` object.
@@ -26,7 +26,7 @@ Products, product projections, categories, carts, orders, payments, customers, d
 PHP 8.4 or later.
 
 ```bash
-composer require dmorenof/commercetools-sdk
+composer require sdk-generator/commercetools-sdk
 ```
 
 ## Quick start
@@ -97,7 +97,7 @@ try {
 
 - [Operations catalog](docs/OPERATIONS.md)
 - [Vendor documentation](https://docs.commercetools.com/api/)
-- [sdk-runtime](https://github.com/dmorenof/sdk-runtime) (what every SDK shares) and [sdk-generator](https://github.com/dmorenof/sdk-generator)
+- [sdk-runtime](https://github.com/sdk-generator/sdk-runtime) (what every SDK shares) and [sdk-generator](https://github.com/sdk-generator/sdk-generator)
 - [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md)
 
 ## License

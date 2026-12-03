@@ -1,9 +1,9 @@
 {
-    "name": "dmorenof/commercetools-sdk",
+    "name": "sdk-generator/commercetools-sdk",
     "description": "Unofficial PHP SDK for the commercetools Composable Commerce HTTP API: products, carts, orders, customers, discounts, stores and the rest of a project. Generated from commercetools' published RAML.",
     "type": "library",
     "license": "MIT",
-    "homepage": "https://github.com/dmorenof/commercetools-sdk",
+    "homepage": "https://github.com/sdk-generator/commercetools-sdk",
     "keywords": [
         "sdk",
         "api-client",
@@ -21,8 +21,11 @@
         }
     ],
     "require": {
-        "dmorenof/sdk-runtime": "^1.14.1",
+        "sdk-generator/sdk-runtime": "^1.15.0",
         "php": "^8.4"
+    },
+    "replace": {
+        "dmorenof/commercetools-sdk": "self.version"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.5",
