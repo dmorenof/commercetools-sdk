@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Variant;
 /**
  * The request body for a bulk update of Variants.
  */
-final class BulkUpdate extends \Dmorenof\SdkRuntime\DTO
+final class BulkUpdate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'actions',
@@ -46,8 +46,8 @@ final class BulkUpdate extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'actions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->actions = new \CommercetoolsSDK\Collections\Variant\BulkUpdate\ActionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Variant\UpdateAction::class)) : parent::assignMember($name, $value),
-            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \CommercetoolsSDK\Collections\Variant\BulkUpdate\ItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Variant\BulkUpdateItem::class)) : parent::assignMember($name, $value),
+            'actions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->actions = new \CommercetoolsSDK\Collections\Variant\BulkUpdate\ActionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Variant\UpdateAction::class)) : parent::assignMember($name, $value),
+            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \CommercetoolsSDK\Collections\Variant\BulkUpdate\ItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Variant\BulkUpdateItem::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

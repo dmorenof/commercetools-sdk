@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Payment;
 /**
  * Draft type that stores the data to create a [RecurringPaymentAllocation](ctp:api:type:RecurringPaymentAllocation).
  */
-final class AllocationDraft extends \Dmorenof\SdkRuntime\DTO
+final class AllocationDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'allocation',

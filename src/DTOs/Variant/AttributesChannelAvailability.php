@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Variant;
 /**
  * Availability of a Variant in a specific supply [Channel](ctp:api:type:Channel).
  */
-final class AttributesChannelAvailability extends \Dmorenof\SdkRuntime\DTO
+final class AttributesChannelAvailability extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Number of items of this Variant that are in stock in the specified [Channel](ctp:api:type:Channel).

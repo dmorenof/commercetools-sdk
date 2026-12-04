@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\GetParams\ByProjectKey;
 
-final class McpServers extends \Dmorenof\SdkRuntime\DTO
+final class McpServers extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Customer\GroupPagedQuery;
 /**
  * [PagedQueryResult](/general-concepts#pagedqueryresult) with `results` containing an array of [CustomerGroup](ctp:api:type:CustomerGroup).
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

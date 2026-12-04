@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\InBusinessUnit\KeyBusinessUnitKey\Me;
 
-final class Customers extends \Dmorenof\SdkRuntime\DTO
+final class Customers extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'businessUnitKey',

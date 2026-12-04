@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Custom;
 /**
  * Defines an allowed value of a [CustomFieldEnumType](ctp:api:type:CustomFieldEnumType) field.
  */
-final class FieldEnumValue extends \Dmorenof\SdkRuntime\DTO
+final class FieldEnumValue extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

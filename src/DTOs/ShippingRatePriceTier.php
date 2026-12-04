@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs;
 
-class ShippingRatePriceTier extends \Dmorenof\SdkRuntime\DTO
+class ShippingRatePriceTier extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

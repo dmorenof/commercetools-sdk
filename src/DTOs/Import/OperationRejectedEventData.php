@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Import;
 /**
  * The `data` of the [Import Operation Rejected Event](ctp:api:type:ImportOperationRejectedEvent).
  */
-final class OperationRejectedEventData extends \Dmorenof\SdkRuntime\DTO
+final class OperationRejectedEventData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Generic type holding specific ShippingRateInputDraft types.
  */
-class ShippingRateInputDraft extends \Dmorenof\SdkRuntime\DTO
+class ShippingRateInputDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

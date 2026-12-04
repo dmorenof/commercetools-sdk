@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PostParams\ByProjectKey;
 
-final class StandalonePrices extends \Dmorenof\SdkRuntime\DTO
+final class StandalonePrices extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

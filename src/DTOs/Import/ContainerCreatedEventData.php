@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Import;
 /**
  * The `data` of the [Import Container Created Event](ctp:api:type:ImportContainerCreatedEvent).
  */
-final class ContainerCreatedEventData extends \Dmorenof\SdkRuntime\DTO
+final class ContainerCreatedEventData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

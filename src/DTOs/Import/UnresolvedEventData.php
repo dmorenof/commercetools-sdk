@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Import;
 /**
  * The `data` of the [Import Unresolved Event](ctp:api:type:ImportUnresolvedEvent).
  */
-final class UnresolvedEventData extends \Dmorenof\SdkRuntime\DTO
+final class UnresolvedEventData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

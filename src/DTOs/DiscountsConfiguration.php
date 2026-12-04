@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Holds the configuration for behavior of Product and Cart Discounts.
  */
-final class DiscountsConfiguration extends \Dmorenof\SdkRuntime\DTO
+final class DiscountsConfiguration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'discountCombinationMode',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\AsAssociate\ByAssociateId\InBusinessUnit\KeyBusinessUnitKey\ShoppingLists;
 
-final class ByID extends \Dmorenof\SdkRuntime\DTO
+final class ByID extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ID',

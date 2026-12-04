@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PostParams\ByProjectKey\InStore\KeyStoreKey\Products\KeyProductKey;
 
-final class ProductTailoring extends \Dmorenof\SdkRuntime\DTO
+final class ProductTailoring extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

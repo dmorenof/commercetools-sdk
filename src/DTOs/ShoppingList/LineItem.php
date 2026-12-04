@@ -9,7 +9,7 @@ namespace CommercetoolsSDK\DTOs\ShoppingList;
  *
  * In addition to standard [Reference Expansion](/general-concepts#reference-expansion), a ShoppingListLineItem offers expansion on `productSlug` and `variant`, defined with the query parameter `expand`.
  */
-final class LineItem extends \Dmorenof\SdkRuntime\DTO
+final class LineItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'addedAt',

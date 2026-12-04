@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Method;
 
-final class TaxedPrice extends \Dmorenof\SdkRuntime\DTO
+final class TaxedPrice extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'shippingMethodKey',

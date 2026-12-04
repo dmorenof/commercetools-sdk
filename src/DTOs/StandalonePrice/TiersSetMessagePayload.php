@@ -24,8 +24,8 @@ final class TiersSetMessagePayload extends \CommercetoolsSDK\DTOs\Message\Payloa
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'previousTiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->previousTiers = new \CommercetoolsSDK\Collections\Price\TiersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Price\Tier::class)) : parent::assignMember($name, $value),
-            'tiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiers = new \CommercetoolsSDK\Collections\Price\TiersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Price\Tier::class)) : parent::assignMember($name, $value),
+            'previousTiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->previousTiers = new \CommercetoolsSDK\Collections\Price\TiersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Price\Tier::class)) : parent::assignMember($name, $value),
+            'tiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiers = new \CommercetoolsSDK\Collections\Price\TiersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Price\Tier::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

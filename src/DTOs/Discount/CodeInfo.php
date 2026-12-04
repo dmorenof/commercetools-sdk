@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Discount;
 
-final class CodeInfo extends \Dmorenof\SdkRuntime\DTO
+final class CodeInfo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'discountCode',

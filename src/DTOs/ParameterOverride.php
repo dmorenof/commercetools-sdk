@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Override applied to a single parameter of a tool's input schema. At least one of `description`, `const`, `default`, or `allowedTypes` must be present. `const` is mutually exclusive with both `default` and `allowedTypes`. Parameter values are JSON values.
  */
-final class ParameterOverride extends \Dmorenof\SdkRuntime\DTO
+final class ParameterOverride extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

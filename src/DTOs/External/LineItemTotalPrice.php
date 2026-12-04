@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\External;
 
-final class LineItemTotalPrice extends \Dmorenof\SdkRuntime\DTO
+final class LineItemTotalPrice extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'price',

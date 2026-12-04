@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * `ContainerAndKey` is specific to [Custom Objects](ctp:api:type:CustomObject). Custom Objects are grouped into containers, which can be used like namespaces. Within a given container, a user-defined key can be used to uniquely identify resources.
  */
-final class ContainerAndKey extends \Dmorenof\SdkRuntime\DTO
+final class ContainerAndKey extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'container',

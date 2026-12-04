@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Approver;
 
-final class DisjunctionDraft extends \Dmorenof\SdkRuntime\DTO
+final class DisjunctionDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'or_',
@@ -36,7 +36,7 @@ final class DisjunctionDraft extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'or' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->or_ = new \CommercetoolsSDK\Collections\Approver\DisjunctionDraft\OrCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Rule\ApproverDraft::class)) : parent::assignMember($name, $value),
+            'or' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->or_ = new \CommercetoolsSDK\Collections\Approver\DisjunctionDraft\OrCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Rule\ApproverDraft::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

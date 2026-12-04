@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\Collections\Update;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\CommercetoolsSDK\DTOs\UpdateAction> */
-final class ActionsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\CommercetoolsSDK\DTOs\UpdateAction> */
+final class ActionsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \CommercetoolsSDK\DTOs\UpdateAction::class;
 }

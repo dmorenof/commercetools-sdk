@@ -19,7 +19,7 @@ final class TypeChangeAttributeOrderAction extends \CommercetoolsSDK\DTOs\Produc
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \CommercetoolsSDK\Collections\Product\Type\AttributesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Attribute\Definition::class)) : parent::assignMember($name, $value),
+            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \CommercetoolsSDK\Collections\Product\Type\AttributesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Attribute\Definition::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

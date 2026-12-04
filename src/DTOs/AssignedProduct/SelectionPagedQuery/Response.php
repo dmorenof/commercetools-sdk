@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\AssignedProduct\SelectionPagedQuery;
 /**
  * [PagedQueryResult](/general-concepts#pagedqueryresult) containing an array of [AssignedProductSelection](ctp:api:type:AssignedProductSelection).
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',
@@ -70,7 +70,7 @@ final class Response extends \Dmorenof\SdkRuntime\DTO
             'count' => is_int($value) ? $this->count = $value : parent::assignMember($name, $value),
             'limit' => is_int($value) ? $this->limit = $value : parent::assignMember($name, $value),
             'offset' => is_int($value) ? $this->offset = $value : parent::assignMember($name, $value),
-            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \CommercetoolsSDK\Collections\AssignedProduct\SelectionPagedQuery\Response\ResultsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\AssignedProduct\Selection::class)) : parent::assignMember($name, $value),
+            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \CommercetoolsSDK\Collections\AssignedProduct\SelectionPagedQuery\Response\ResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\AssignedProduct\Selection::class)) : parent::assignMember($name, $value),
             'total' => is_int($value) ? $this->total = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\McpServer;
 /**
  * Draft representation for creating a new MCP Server.
  */
-final class Draft extends \Dmorenof\SdkRuntime\DTO
+final class Draft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

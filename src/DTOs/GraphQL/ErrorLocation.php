@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\GraphQL;
 /**
  * Represents the location within your query where the error occurred.
  */
-final class ErrorLocation extends \Dmorenof\SdkRuntime\DTO
+final class ErrorLocation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'column',

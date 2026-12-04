@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\CheckoutPayment;
 /**
  * Generated when a payment authorization is successfully cancelled in Checkout. This event indicates that the payment is cancelled before it is charged.
  */
-final class AuthorizationCancelledEvent extends \Dmorenof\SdkRuntime\DTO
+final class AuthorizationCancelledEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

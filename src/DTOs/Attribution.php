@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Indicates the source and method that indirectly created or modified the resource. This is present on resources created or updated after 1 April 2024.
  */
-final class Attribution extends \Dmorenof\SdkRuntime\DTO
+final class Attribution extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'source',

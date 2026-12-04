@@ -9,7 +9,7 @@ namespace CommercetoolsSDK\DTOs\Agent;
  *
  * For an `application/json` request, use [AgentResponsesRequest](ctp:api:type:AgentResponsesRequest) instead.
  */
-final class ResponsesPayload extends \Dmorenof\SdkRuntime\DTO
+final class ResponsesPayload extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'locale',

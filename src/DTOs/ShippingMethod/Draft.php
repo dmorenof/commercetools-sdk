@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\ShippingMethod;
 
-final class Draft extends \Dmorenof\SdkRuntime\DTO
+final class Draft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'isDefault',
@@ -90,7 +90,7 @@ final class Draft extends \Dmorenof\SdkRuntime\DTO
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'predicate' => is_string($value) ? $this->predicate = $value : parent::assignMember($name, $value),
             'taxCategory' => $value instanceof \stdClass ? $this->taxCategory = new \CommercetoolsSDK\DTOs\TaxCategory\ResourceIdentifier($value) : parent::assignMember($name, $value),
-            'zoneRates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->zoneRates = new \CommercetoolsSDK\Collections\ShippingMethod\Draft\ZoneRatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Zone\RateDraft::class)) : parent::assignMember($name, $value),
+            'zoneRates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->zoneRates = new \CommercetoolsSDK\Collections\ShippingMethod\Draft\ZoneRatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Zone\RateDraft::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

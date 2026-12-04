@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * The representation of a [Line Item](/api/carts-orders-overview#line-items) in a [Cart](ctp:api:type:Cart) or in an [Order](ctp:api:type:Order).
  */
-final class LineItem extends \Dmorenof\SdkRuntime\DTO
+final class LineItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'discountedPricePerQuantity',
@@ -108,13 +108,13 @@ final class LineItem extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'addedAt' => is_string($value) ? $this->addedAt = $value : parent::assignMember($name, $value),
             'custom' => $value instanceof \stdClass ? $this->custom = new \CommercetoolsSDK\DTOs\Custom\Fields($value) : parent::assignMember($name, $value),
-            'discountedPricePerQuantity' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discountedPricePerQuantity = new \CommercetoolsSDK\Collections\Custom\LineItem\PerQuantityCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Discounted\LineItemPriceForQuantity::class)) : parent::assignMember($name, $value),
+            'discountedPricePerQuantity' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discountedPricePerQuantity = new \CommercetoolsSDK\Collections\Custom\LineItem\PerQuantityCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Discounted\LineItemPriceForQuantity::class)) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'inventoryMode' => is_string($value) ? $this->inventoryMode = \CommercetoolsSDK\Enums\InventoryMode::from($value) : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
             'lastModifiedAt' => is_string($value) ? $this->lastModifiedAt = $value : parent::assignMember($name, $value),
             'lineItemMode' => is_string($value) ? $this->lineItemMode = \CommercetoolsSDK\Enums\LineItem\LineModeEnum::from($value) : parent::assignMember($name, $value),
-            'perMethodTaxRate' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->perMethodTaxRate = new \CommercetoolsSDK\Collections\Custom\LineItem\TaxRateCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Method\TaxRate::class)) : parent::assignMember($name, $value),
+            'perMethodTaxRate' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->perMethodTaxRate = new \CommercetoolsSDK\Collections\Custom\LineItem\TaxRateCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Method\TaxRate::class)) : parent::assignMember($name, $value),
             'price' => $value instanceof \stdClass ? $this->price = new \CommercetoolsSDK\DTOs\Price($value) : parent::assignMember($name, $value),
             'priceMode' => is_string($value) ? $this->priceMode = \CommercetoolsSDK\Enums\LineItem\PriceMode::from($value) : parent::assignMember($name, $value),
             'productId' => is_string($value) ? $this->productId = $value : parent::assignMember($name, $value),
@@ -122,10 +122,10 @@ final class LineItem extends \Dmorenof\SdkRuntime\DTO
             'quantity' => is_int($value) ? $this->quantity = $value : parent::assignMember($name, $value),
             'recurrenceInfo' => $value instanceof \stdClass ? $this->recurrenceInfo = new \CommercetoolsSDK\DTOs\LineItem\RecurrenceInfo($value) : parent::assignMember($name, $value),
             'shippingDetails' => $value instanceof \stdClass ? $this->shippingDetails = new \CommercetoolsSDK\DTOs\ItemShipping\Details($value) : parent::assignMember($name, $value),
-            'state' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->state = new \CommercetoolsSDK\Collections\Custom\LineItem\StateCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ItemState::class)) : parent::assignMember($name, $value),
+            'state' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->state = new \CommercetoolsSDK\Collections\Custom\LineItem\StateCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ItemState::class)) : parent::assignMember($name, $value),
             'taxRate' => $value instanceof \stdClass ? $this->taxRate = new \CommercetoolsSDK\DTOs\TaxRate($value) : parent::assignMember($name, $value),
             'taxedPrice' => $value instanceof \stdClass ? $this->taxedPrice = new \CommercetoolsSDK\DTOs\Taxed\ItemPrice($value) : parent::assignMember($name, $value),
-            'taxedPricePortions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->taxedPricePortions = new \CommercetoolsSDK\Collections\Custom\LineItem\PricePortionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Method\TaxedPrice::class)) : parent::assignMember($name, $value),
+            'taxedPricePortions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->taxedPricePortions = new \CommercetoolsSDK\Collections\Custom\LineItem\PricePortionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Method\TaxedPrice::class)) : parent::assignMember($name, $value),
             'totalPrice' => $value instanceof \stdClass ? $this->totalPrice = new \CommercetoolsSDK\DTOs\CentPrecisionMoney($value) : parent::assignMember($name, $value),
             'variant' => $value instanceof \stdClass ? $this->variant = new \CommercetoolsSDK\DTOs\Product\Variant($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

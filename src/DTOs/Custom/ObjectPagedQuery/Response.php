@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Custom\ObjectPagedQuery;
 /**
  * [PagedQueryResult](/api/general-concepts#pagedqueryresult) with `results` containing an array of [CustomObject](ctp:api:type:CustomObject).
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

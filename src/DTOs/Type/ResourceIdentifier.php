@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Type;
 /**
  * [ResourceIdentifier](ctp:api:type:ResourceIdentifier) of a [Type](ctp:api:type:Type). Either `id` or `key` is required. If both are set, an [InvalidJsonInput](ctp:api:type:InvalidJsonInputError) error is returned.
  */
-final class ResourceIdentifier extends \Dmorenof\SdkRuntime\DTO
+final class ResourceIdentifier extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'key' => [

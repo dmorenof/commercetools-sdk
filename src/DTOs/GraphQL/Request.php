@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\GraphQL;
 /**
  * The query, operation name, and variables that are sent to the GraphQL API.
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'query',

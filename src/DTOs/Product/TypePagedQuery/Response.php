@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Product\TypePagedQuery;
 /**
  * [PagedQueryResult](/api/general-concepts#pagedqueryresult) with results containing an array of [ProductType](ctp:api:type:ProductType).
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Contains information on how items are shipped to Customers, for example, a delivery note.
  */
-final class Delivery extends \Dmorenof\SdkRuntime\DTO
+final class Delivery extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',
@@ -59,9 +59,9 @@ final class Delivery extends \Dmorenof\SdkRuntime\DTO
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'custom' => $value instanceof \stdClass ? $this->custom = new \CommercetoolsSDK\DTOs\Custom\Fields($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \CommercetoolsSDK\Collections\Delivery\ItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Delivery\Item::class)) : parent::assignMember($name, $value),
+            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \CommercetoolsSDK\Collections\Delivery\ItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Delivery\Item::class)) : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
-            'parcels' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->parcels = new \CommercetoolsSDK\Collections\Delivery\ParcelsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Parcel::class)) : parent::assignMember($name, $value),
+            'parcels' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->parcels = new \CommercetoolsSDK\Collections\Delivery\ParcelsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Parcel::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

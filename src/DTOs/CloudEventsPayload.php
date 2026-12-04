@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * The [CloudEventsFormat](ctp:api:type:CloudEventsFormat) represents event data in a way that conforms to a common specification. The payload can be found inside the `data` field.
  */
-final class CloudEventsPayload extends \Dmorenof\SdkRuntime\DTO
+final class CloudEventsPayload extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

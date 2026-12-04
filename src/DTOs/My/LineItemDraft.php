@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\My;
 /**
  * For Product Variant identification, either the `productId` and `variantId`, or `sku` must be provided.
  */
-final class LineItemDraft extends \Dmorenof\SdkRuntime\DTO
+final class LineItemDraft extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'key' => [

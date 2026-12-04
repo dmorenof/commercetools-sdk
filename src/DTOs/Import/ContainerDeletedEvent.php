@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Import;
 /**
  * Generated when an [Import Container](ctp:import:type:ImportContainer) is deleted.
  */
-final class ContainerDeletedEvent extends \Dmorenof\SdkRuntime\DTO
+final class ContainerDeletedEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

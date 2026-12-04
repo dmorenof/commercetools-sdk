@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Parcel;
 
-final class Measurements extends \Dmorenof\SdkRuntime\DTO
+final class Measurements extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'heightInMillimeter' => [

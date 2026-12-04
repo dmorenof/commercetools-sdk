@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Order;
 
-final class FromCartDraft extends \Dmorenof\SdkRuntime\DTO
+final class FromCartDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'version',

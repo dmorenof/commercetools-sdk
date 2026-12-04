@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Store;
 /**
  * [KeyReference](ctp:api:type:KeyReference) to a [Store](ctp:api:type:Store).
  */
-final class KeyReference extends \Dmorenof\SdkRuntime\DTO
+final class KeyReference extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

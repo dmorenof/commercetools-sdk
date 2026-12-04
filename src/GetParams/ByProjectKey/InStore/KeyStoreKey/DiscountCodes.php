@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\GetParams\ByProjectKey\InStore\KeyStoreKey;
 
-final class DiscountCodes extends \Dmorenof\SdkRuntime\DTO
+final class DiscountCodes extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

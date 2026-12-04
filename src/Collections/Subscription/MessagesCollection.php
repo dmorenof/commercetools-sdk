@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\Collections\Subscription;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\CommercetoolsSDK\DTOs\Message\Subscription> */
-final class MessagesCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\CommercetoolsSDK\DTOs\Message\Subscription> */
+final class MessagesCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \CommercetoolsSDK\DTOs\Message\Subscription::class;
 }

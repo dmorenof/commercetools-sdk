@@ -29,7 +29,7 @@ final class PriceDiscountsSetMessage extends \CommercetoolsSDK\DTOs\Message
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'updatedPrices' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->updatedPrices = new \CommercetoolsSDK\Collections\Product\PriceDiscountsSetMessage\UpdatedPricesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Product\PriceDiscountsSetUpdatedPrice::class)) : parent::assignMember($name, $value),
+            'updatedPrices' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->updatedPrices = new \CommercetoolsSDK\Collections\Product\PriceDiscountsSetMessage\UpdatedPricesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Product\PriceDiscountsSetUpdatedPrice::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

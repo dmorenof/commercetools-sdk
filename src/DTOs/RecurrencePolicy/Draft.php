@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\RecurrencePolicy;
 
-final class Draft extends \Dmorenof\SdkRuntime\DTO
+final class Draft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

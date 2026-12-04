@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Approval;
 
-final class RuleUpdate extends \Dmorenof\SdkRuntime\DTO
+final class RuleUpdate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'actions',

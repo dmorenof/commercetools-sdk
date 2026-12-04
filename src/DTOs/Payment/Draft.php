@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Payment;
 
-final class Draft extends \Dmorenof\SdkRuntime\DTO
+final class Draft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amountPlanned',
@@ -74,11 +74,11 @@ final class Draft extends \Dmorenof\SdkRuntime\DTO
             'custom' => $value instanceof \stdClass ? $this->custom = new \CommercetoolsSDK\DTOs\Custom\FieldsDraft($value) : parent::assignMember($name, $value),
             'externalId' => is_string($value) ? $this->externalId = $value : parent::assignMember($name, $value),
             'interfaceId' => is_string($value) ? $this->interfaceId = $value : parent::assignMember($name, $value),
-            'interfaceInteractions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->interfaceInteractions = new \CommercetoolsSDK\Collections\Payment\Draft\InterfaceInteractionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Custom\FieldsDraft::class)) : parent::assignMember($name, $value),
+            'interfaceInteractions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->interfaceInteractions = new \CommercetoolsSDK\Collections\Payment\Draft\InterfaceInteractionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Custom\FieldsDraft::class)) : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
             'paymentMethodInfo' => $value instanceof \stdClass ? $this->paymentMethodInfo = new \CommercetoolsSDK\DTOs\Payment\MethodInfoDraft($value) : parent::assignMember($name, $value),
             'paymentStatus' => $value instanceof \stdClass ? $this->paymentStatus = new \CommercetoolsSDK\DTOs\Payment\StatusDraft($value) : parent::assignMember($name, $value),
-            'transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->transactions = new \CommercetoolsSDK\Collections\Payment\Draft\TransactionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Transaction\Draft::class)) : parent::assignMember($name, $value),
+            'transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->transactions = new \CommercetoolsSDK\Collections\Payment\Draft\TransactionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Transaction\Draft::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

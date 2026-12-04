@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\Collections\CommerceMcpServerConfig;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\CommercetoolsSDK\DTOs\ToolCustomization> */
-final class ToolCustomizationsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\CommercetoolsSDK\DTOs\ToolCustomization> */
+final class ToolCustomizationsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \CommercetoolsSDK\DTOs\ToolCustomization::class;
 }

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Contains synchronization activity information of the Order (like export or import).
  */
-final class SyncInfo extends \Dmorenof\SdkRuntime\DTO
+final class SyncInfo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel',

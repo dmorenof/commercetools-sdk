@@ -8,7 +8,7 @@ namespace CommercetoolsSDK\DTOs;
  * Business Unit type to represent the top level of a business.
  * Contains specific fields and values that differentiate a Company from the generic [BusinessUnit](ctp:api:type:BusinessUnit).
  */
-final class Company extends \Dmorenof\SdkRuntime\DTO
+final class Company extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'addresses',
@@ -140,17 +140,17 @@ final class Company extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'approvalRuleMode' => is_string($value) ? $this->approvalRuleMode = \CommercetoolsSDK\Enums\Company\RuleModeEnum::from($value) : parent::assignMember($name, $value),
             'associateMode' => is_string($value) ? $this->associateMode = \CommercetoolsSDK\Enums\BusinessUnit\AssociateMode::from($value) : parent::assignMember($name, $value),
-            'associates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->associates = new \CommercetoolsSDK\Collections\BusinessUnit\AssociatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Associate::class)) : parent::assignMember($name, $value),
+            'associates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->associates = new \CommercetoolsSDK\Collections\BusinessUnit\AssociatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Associate::class)) : parent::assignMember($name, $value),
             'billingAddressIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->billingAddressIds = new \CommercetoolsSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
             'contactEmail' => is_string($value) ? $this->contactEmail = $value : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'custom' => $value instanceof \stdClass ? $this->custom = new \CommercetoolsSDK\DTOs\Custom\Fields($value) : parent::assignMember($name, $value),
-            'customerGroupAssignments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->customerGroupAssignments = new \CommercetoolsSDK\Collections\BusinessUnit\GroupAssignmentsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Customer\GroupAssignment::class)) : parent::assignMember($name, $value),
+            'customerGroupAssignments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->customerGroupAssignments = new \CommercetoolsSDK\Collections\BusinessUnit\GroupAssignmentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Customer\GroupAssignment::class)) : parent::assignMember($name, $value),
             'defaultBillingAddressId' => is_string($value) ? $this->defaultBillingAddressId = $value : parent::assignMember($name, $value),
             'defaultShippingAddressId' => is_string($value) ? $this->defaultShippingAddressId = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'inheritedAssociates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->inheritedAssociates = new \CommercetoolsSDK\Collections\BusinessUnit\InheritedAssociatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\InheritedAssociate::class)) : parent::assignMember($name, $value),
-            'inheritedStores' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->inheritedStores = new \CommercetoolsSDK\Collections\BusinessUnit\InheritedStoresCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Store\KeyReference::class)) : parent::assignMember($name, $value),
+            'inheritedAssociates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->inheritedAssociates = new \CommercetoolsSDK\Collections\BusinessUnit\InheritedAssociatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\InheritedAssociate::class)) : parent::assignMember($name, $value),
+            'inheritedStores' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->inheritedStores = new \CommercetoolsSDK\Collections\BusinessUnit\InheritedStoresCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Store\KeyReference::class)) : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
             'lastModifiedAt' => is_string($value) ? $this->lastModifiedAt = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
@@ -158,7 +158,7 @@ final class Company extends \Dmorenof\SdkRuntime\DTO
             'shippingAddressIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->shippingAddressIds = new \CommercetoolsSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \CommercetoolsSDK\Enums\BusinessUnit\Status::from($value) : parent::assignMember($name, $value),
             'storeMode' => is_string($value) ? $this->storeMode = \CommercetoolsSDK\Enums\BusinessUnit\StoreMode::from($value) : parent::assignMember($name, $value),
-            'stores' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->stores = new \CommercetoolsSDK\Collections\BusinessUnit\InheritedStoresCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Store\KeyReference::class)) : parent::assignMember($name, $value),
+            'stores' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->stores = new \CommercetoolsSDK\Collections\BusinessUnit\InheritedStoresCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Store\KeyReference::class)) : parent::assignMember($name, $value),
             'topLevelUnit' => $value instanceof \stdClass ? $this->topLevelUnit = new \CommercetoolsSDK\DTOs\BusinessUnit\KeyReference($value) : parent::assignMember($name, $value),
             'unitType' => is_string($value) ? $this->unitType = \CommercetoolsSDK\Enums\BusinessUnit\Type::from($value) : parent::assignMember($name, $value),
             'version' => is_int($value) ? $this->version = $value : parent::assignMember($name, $value),

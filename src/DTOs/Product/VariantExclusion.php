@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Product;
 /**
  * Defines the Product Variants that are excluded from a Product Selection with `IndividualExclusion` [ProductSelectionMode](ctp:api:type:ProductSelectionMode). Product Variants not listed remain available in the Product Selection.
  */
-final class VariantExclusion extends \Dmorenof\SdkRuntime\DTO
+final class VariantExclusion extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'skus',

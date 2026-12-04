@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\StandalonePrice;
 
-final class Draft extends \Dmorenof\SdkRuntime\DTO
+final class Draft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'sku',
@@ -77,7 +77,7 @@ final class Draft extends \Dmorenof\SdkRuntime\DTO
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
             'sku' => is_string($value) ? $this->sku = $value : parent::assignMember($name, $value),
             'staged' => $value instanceof \stdClass ? $this->staged = new \CommercetoolsSDK\DTOs\StagedPriceDraft($value) : parent::assignMember($name, $value),
-            'tiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiers = new \CommercetoolsSDK\Collections\Price\Draft\TiersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Price\TierDraft::class)) : parent::assignMember($name, $value),
+            'tiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiers = new \CommercetoolsSDK\Collections\Price\Draft\TiersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Price\TierDraft::class)) : parent::assignMember($name, $value),
             'validFrom' => is_string($value) ? $this->validFrom = $value : parent::assignMember($name, $value),
             'validUntil' => is_string($value) ? $this->validUntil = $value : parent::assignMember($name, $value),
             'value' => $value instanceof \stdClass ? $this->value = new \CommercetoolsSDK\DTOs\Money($value) : parent::assignMember($name, $value),

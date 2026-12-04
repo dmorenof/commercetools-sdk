@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\Collections\Order;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\CommercetoolsSDK\DTOs\ReturnInfo> */
-final class ReturnInfoCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\CommercetoolsSDK\DTOs\ReturnInfo> */
+final class ReturnInfoCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \CommercetoolsSDK\DTOs\ReturnInfo::class;
 }

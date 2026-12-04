@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Product;
 
-final class SelectionUpdate extends \Dmorenof\SdkRuntime\DTO
+final class SelectionUpdate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'actions',

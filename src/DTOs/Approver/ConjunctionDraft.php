@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Approver;
 
-final class ConjunctionDraft extends \Dmorenof\SdkRuntime\DTO
+final class ConjunctionDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'and_',
@@ -37,7 +37,7 @@ final class ConjunctionDraft extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'and' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->and_ = new \CommercetoolsSDK\Collections\Approver\ConjunctionDraft\AndCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Approver\DisjunctionDraft::class)) : parent::assignMember($name, $value),
+            'and' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->and_ = new \CommercetoolsSDK\Collections\Approver\ConjunctionDraft\AndCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Approver\DisjunctionDraft::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Discounted;
 
-final class Price extends \Dmorenof\SdkRuntime\DTO
+final class Price extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'discount',

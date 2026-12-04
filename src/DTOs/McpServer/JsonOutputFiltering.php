@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\McpServer;
 /**
  * Response field-filtering rules applied to `tools/call` results on the MCP Server. Every field is optional; an empty object filters nothing.
  */
-final class JsonOutputFiltering extends \Dmorenof\SdkRuntime\DTO
+final class JsonOutputFiltering extends \SDKGenerator\Runtime\DTO
 {
     public \CommercetoolsSDK\DTOs\McpServer\JsonOutputFilteringMatcher $drop;
     /**

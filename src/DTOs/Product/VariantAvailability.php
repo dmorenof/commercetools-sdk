@@ -9,7 +9,7 @@ namespace CommercetoolsSDK\DTOs\Product;
  *
  * Only available for Projects with the [ProductCatalogModel](ctp:api:type:ProductCatalogModel) `Classic`.
  */
-final class VariantAvailability extends \Dmorenof\SdkRuntime\DTO
+final class VariantAvailability extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Number of items of the Product Variant that are in stock.

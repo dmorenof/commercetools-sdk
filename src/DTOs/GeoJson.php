@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * GeoJSON Geometry represents a [Geometry Object](https://datatracker.ietf.org/doc/html/rfc7946#section-3.1) as defined in the GeoJSON standard.
  */
-class GeoJson extends \Dmorenof\SdkRuntime\DTO
+class GeoJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

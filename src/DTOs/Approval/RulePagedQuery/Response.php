@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Approval\RulePagedQuery;
 /**
  * [PagedQueryResult](/api/general-concepts#pagedqueryresult) with results containing an array of [ApprovalRule](ctp:api:type:ApprovalRule).
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

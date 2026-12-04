@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Review\SetTargetAction;
 
-final class TargetDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class TargetDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\CommercetoolsSDK\DTOs\Product\ResourceIdentifier::class, \CommercetoolsSDK\DTOs\Channel\ResourceIdentifier::class];
     protected const array BRANCH_SCHEMAS = [

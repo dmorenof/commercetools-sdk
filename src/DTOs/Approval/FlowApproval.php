@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Approval;
 
-final class FlowApproval extends \Dmorenof\SdkRuntime\DTO
+final class FlowApproval extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'approvedAt',

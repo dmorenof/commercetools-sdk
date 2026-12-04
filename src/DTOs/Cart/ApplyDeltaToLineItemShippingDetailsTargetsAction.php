@@ -29,7 +29,7 @@ final class ApplyDeltaToLineItemShippingDetailsTargetsAction extends \Commerceto
         match ($name) {
             'lineItemId' => is_string($value) ? $this->lineItemId = $value : parent::assignMember($name, $value),
             'lineItemKey' => is_string($value) ? $this->lineItemKey = $value : parent::assignMember($name, $value),
-            'targetsDelta' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->targetsDelta = new \CommercetoolsSDK\Collections\Cart\ApplyDeltaToCustomLineItemShippingDetailsTargetsAction\TargetsDeltaCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ItemShipping\Target::class)) : parent::assignMember($name, $value),
+            'targetsDelta' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->targetsDelta = new \CommercetoolsSDK\Collections\Cart\ApplyDeltaToCustomLineItemShippingDetailsTargetsAction\TargetsDeltaCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ItemShipping\Target::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

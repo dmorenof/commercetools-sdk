@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Subscription\PagedQuery;
 /**
  * [PagedQueryResult](/api/general-concepts#pagedqueryresult) with `results` containing an array of [Subscription](ctp:api:type:Subscription).
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

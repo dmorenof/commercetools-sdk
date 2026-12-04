@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\CheckoutPayment;
 /**
  * Generated when an attempt to charge a payment fails in Checkout. Even if a payment was previously authorized, charging it may still fail.
  */
-final class ChargeFailedEvent extends \Dmorenof\SdkRuntime\DTO
+final class ChargeFailedEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

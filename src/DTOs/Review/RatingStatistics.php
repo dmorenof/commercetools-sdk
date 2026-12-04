@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Review;
 
-final class RatingStatistics extends \Dmorenof\SdkRuntime\DTO
+final class RatingStatistics extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'averageRating',

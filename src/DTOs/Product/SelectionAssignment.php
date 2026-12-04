@@ -10,7 +10,7 @@ namespace CommercetoolsSDK\DTOs\Product;
  * - `variantSelection` field for a Product Selection with `Individual` [ProductSelectionMode](ctp:api:type:ProductSelectionMode).
  * - `variantExclusion` field for a Product Selection with `IndividualExclusion` [ProductSelectionMode](ctp:api:type:ProductSelectionMode).
  */
-final class SelectionAssignment extends \Dmorenof\SdkRuntime\DTO
+final class SelectionAssignment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'product',

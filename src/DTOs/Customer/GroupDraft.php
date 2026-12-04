@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Customer;
 
-final class GroupDraft extends \Dmorenof\SdkRuntime\DTO
+final class GroupDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'groupName',

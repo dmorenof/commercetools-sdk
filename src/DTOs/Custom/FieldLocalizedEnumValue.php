@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Custom;
 /**
  * Defines an allowed value of a [CustomFieldLocalizedEnumType](ctp:api:type:CustomFieldLocalizedEnumType) field.
  */
-final class FieldLocalizedEnumValue extends \Dmorenof\SdkRuntime\DTO
+final class FieldLocalizedEnumValue extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

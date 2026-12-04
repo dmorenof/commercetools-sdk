@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\McpServer;
 /**
  * Base type for MCP Server update actions. The `action` discriminator identifies the concrete update action to perform.
  */
-class UpdateAction extends \Dmorenof\SdkRuntime\DTO
+class UpdateAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Product;
 
-final class SearchFacetRangesValue extends \Dmorenof\SdkRuntime\DTO
+final class SearchFacetRangesValue extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'field',
@@ -47,7 +47,7 @@ final class SearchFacetRangesValue extends \Dmorenof\SdkRuntime\DTO
             'language' => is_string($value) ? $this->language = $value : parent::assignMember($name, $value),
             'level' => is_string($value) ? $this->level = \CommercetoolsSDK\Enums\Product\SearchFacetRangesValue\LevelEnum::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'ranges' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->ranges = new \CommercetoolsSDK\Collections\Product\SearchFacetRangesValue\RangesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Product\SearchFacetRangesFacetRange::class)) : parent::assignMember($name, $value),
+            'ranges' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->ranges = new \CommercetoolsSDK\Collections\Product\SearchFacetRangesValue\RangesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Product\SearchFacetRangesFacetRange::class)) : parent::assignMember($name, $value),
             'scope' => is_string($value) ? $this->scope = \CommercetoolsSDK\Enums\Product\SearchFacetRangesValue\ScopeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

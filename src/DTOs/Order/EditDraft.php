@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Order;
 
-final class EditDraft extends \Dmorenof\SdkRuntime\DTO
+final class EditDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'resource',

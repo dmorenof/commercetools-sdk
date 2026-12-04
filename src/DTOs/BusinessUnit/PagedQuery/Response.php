@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\BusinessUnit\PagedQuery;
 /**
  * [PagedQueryResult](/api/general-concepts#pagedqueryresult) with results containing an array of [BusinessUnit](ctp:api:type:BusinessUnit).
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

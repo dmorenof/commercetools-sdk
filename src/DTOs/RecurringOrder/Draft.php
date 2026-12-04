@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\RecurringOrder;
 /**
  * Recurring Orders are automatically assigned the Store and/or Business Unit from the associated Cart.
  */
-final class Draft extends \Dmorenof\SdkRuntime\DTO
+final class Draft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cart',

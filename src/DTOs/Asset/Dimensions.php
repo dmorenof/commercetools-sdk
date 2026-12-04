@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Asset;
 /**
  * Dimensions of the Asset source specified by the number of pixels.
  */
-final class Dimensions extends \Dmorenof\SdkRuntime\DTO
+final class Dimensions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'h',

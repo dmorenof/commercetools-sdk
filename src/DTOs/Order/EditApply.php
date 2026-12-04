@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Order;
 /**
  * If the `editVersion` and/or `resourceVersion` do not match the actual version, a [ConcurrentModification](ctp:api:type:ConcurrentModificationError) error will be returned.
  */
-final class EditApply extends \Dmorenof\SdkRuntime\DTO
+final class EditApply extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'editVersion',

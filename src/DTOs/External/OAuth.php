@@ -13,7 +13,7 @@ namespace CommercetoolsSDK\DTOs\External;
  * This middle layer is a custom service that you build and host.
  * It receives the token introspection request from the APIs, routes the token validation to the appropriate external service, and returns the introspection response in the expected format.
  */
-final class OAuth extends \Dmorenof\SdkRuntime\DTO
+final class OAuth extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'authorizationHeader',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK;
 
-class Client extends \Dmorenof\SdkRuntime\ApiClient
+class Client extends \SDKGenerator\Runtime\ApiClient
 {
     protected const array SECURITY_SCHEMES = [
         'oauth_2_0' => [

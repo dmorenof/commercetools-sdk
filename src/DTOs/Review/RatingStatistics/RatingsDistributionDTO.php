@@ -9,6 +9,6 @@ namespace CommercetoolsSDK\DTOs\Review\RatingStatistics;
  * The keys are the different ratings and the values are the count of reviews having this rating.
  * Only the used ratings appear in this object.
  */
-final class RatingsDistributionDTO extends \Dmorenof\SdkRuntime\DTO
+final class RatingsDistributionDTO extends \SDKGenerator\Runtime\DTO
 {
 }

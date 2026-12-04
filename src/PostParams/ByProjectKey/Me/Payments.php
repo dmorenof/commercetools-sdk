@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PostParams\ByProjectKey\Me;
 
-final class Payments extends \Dmorenof\SdkRuntime\DTO
+final class Payments extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

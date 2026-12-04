@@ -7,7 +7,7 @@ require __DIR__ . '/../vendor/autoload.php';
 use CommercetoolsSDK\ByProjectKey\Categories;
 use CommercetoolsSDK\CommercetoolsComposableCommerceAPISDK;
 use CommercetoolsSDK\Configuration;
-use Dmorenof\SdkRuntime\Security\{OAuth2Client, OAuth2ClientCredentials, OAuth2Endpoints, OAuth2Options, SecurityCredentials};
+use SDKGenerator\Runtime\Security\{OAuth2Client, OAuth2ClientCredentials, OAuth2Endpoints, OAuth2Options, SecurityCredentials};
 
 $region = 'europe-west1.gcp';
 $projectKey = getenv('CTP_PROJECT_KEY') ?: 'my-project';

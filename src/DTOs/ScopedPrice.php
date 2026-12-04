@@ -8,7 +8,7 @@ namespace CommercetoolsSDK\DTOs;
  * Scoped Price is contained in a [ProductVariant](ctp:api:type:ProductVariant) which is returned in response to a
  * [Product Projection Search](ctp:api:type:ProductProjectionSearchFilterScopedPrice) request when [Scoped Price Search](/api/pricing-and-discounts-apis-overview#scoped-price-search) is used.
  */
-final class ScopedPrice extends \Dmorenof\SdkRuntime\DTO
+final class ScopedPrice extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currentValue',

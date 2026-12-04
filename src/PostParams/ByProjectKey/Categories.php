@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PostParams\ByProjectKey;
 
-final class Categories extends \Dmorenof\SdkRuntime\DTO
+final class Categories extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

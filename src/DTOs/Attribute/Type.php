@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Attribute;
 /**
  * Umbrella type for specific attribute types discriminated by property `name`.
  */
-class Type extends \Dmorenof\SdkRuntime\DTO
+class Type extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

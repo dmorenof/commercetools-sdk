@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Extension;
 
-final class Draft extends \Dmorenof\SdkRuntime\DTO
+final class Draft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination',
@@ -85,7 +85,7 @@ final class Draft extends \Dmorenof\SdkRuntime\DTO
             'expansionPaths' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->expansionPaths = new \CommercetoolsSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
             'timeoutInMs' => is_int($value) ? $this->timeoutInMs = $value : parent::assignMember($name, $value),
-            'triggers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->triggers = new \CommercetoolsSDK\Collections\Extension\TriggersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Extension\Trigger::class)) : parent::assignMember($name, $value),
+            'triggers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->triggers = new \CommercetoolsSDK\Collections\Extension\TriggersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Extension\Trigger::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

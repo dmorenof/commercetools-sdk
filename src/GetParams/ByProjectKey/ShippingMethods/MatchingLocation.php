@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\GetParams\ByProjectKey\ShippingMethods;
 
-final class MatchingLocation extends \Dmorenof\SdkRuntime\DTO
+final class MatchingLocation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

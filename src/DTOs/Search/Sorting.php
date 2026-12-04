@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Search;
 /**
  * Sorting parameters provided with a Search request.
  */
-final class Sorting extends \Dmorenof\SdkRuntime\DTO
+final class Sorting extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'field',

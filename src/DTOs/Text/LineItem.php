@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Text;
 /**
  * TextLineItems are Line Items that use text values instead of references to Products.
  */
-final class LineItem extends \Dmorenof\SdkRuntime\DTO
+final class LineItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'addedAt',

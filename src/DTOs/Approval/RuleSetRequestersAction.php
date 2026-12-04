@@ -22,7 +22,7 @@ final class RuleSetRequestersAction extends \CommercetoolsSDK\DTOs\Approval\Rule
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'requesters' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->requesters = new \CommercetoolsSDK\Collections\Approval\RuleSetRequestersAction\RequestersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Rule\RequesterDraft::class)) : parent::assignMember($name, $value),
+            'requesters' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->requesters = new \CommercetoolsSDK\Collections\Approval\RuleSetRequestersAction\RequestersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Rule\RequesterDraft::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

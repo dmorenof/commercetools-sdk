@@ -9,7 +9,7 @@ namespace CommercetoolsSDK\DTOs;
  * To update the `value` property of a Staged Standalone Price, use the [Change Value](ctp:api:type:StandalonePriceChangeValueAction) update action.
  * To apply all staged changes to the Standalone Price, use the [Apply Staged Changes](ctp:api:type:StandalonePriceApplyStagedChangesAction) update action.
  */
-final class StagedStandalonePrice extends \Dmorenof\SdkRuntime\DTO
+final class StagedStandalonePrice extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'value',

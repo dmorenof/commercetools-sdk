@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * The `data` payload of all payment related event messages.
  */
-final class CheckoutMessagePaymentsPayloadBaseData extends \Dmorenof\SdkRuntime\DTO
+final class CheckoutMessagePaymentsPayloadBaseData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payment',

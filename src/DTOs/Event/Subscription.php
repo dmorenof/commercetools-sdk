@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Event;
 /**
  * For EventSubscription, the format of the payload is custom for each specific notification.
  */
-final class Subscription extends \Dmorenof\SdkRuntime\DTO
+final class Subscription extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'resourceTypeId',

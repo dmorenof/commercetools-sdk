@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Extension;
 /**
  * Configures additional information included in the payload sent to the API Extension.
  */
-final class AdditionalContext extends \Dmorenof\SdkRuntime\DTO
+final class AdditionalContext extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'includeOldResource',

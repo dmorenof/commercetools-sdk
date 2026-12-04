@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Product;
 /**
  * Details about an [Embedded Price](ctp:api:type:Price) that was updated due to a Discount. Specific to [Product Price Discounts Set](ctp:api:type:ProductPriceDiscountsSetMessage) Message.
  */
-final class PriceDiscountsSetUpdatedPrice extends \Dmorenof\SdkRuntime\DTO
+final class PriceDiscountsSetUpdatedPrice extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'priceId',

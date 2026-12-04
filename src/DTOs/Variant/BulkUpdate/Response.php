@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Variant\BulkUpdate;
 /**
  * The response body for a bulk update of Variants. Contains the individual result for each Variant in the request.
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'failureCount',

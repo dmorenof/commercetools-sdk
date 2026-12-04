@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * [PagedQueryResult](/api/general-concepts#pagedqueryresult) with results containing an array of [StagedQuote](ctp:api:type:StagedQuote).
  */
-final class StagedQuotePagedQueryResponse extends \Dmorenof\SdkRuntime\DTO
+final class StagedQuotePagedQueryResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

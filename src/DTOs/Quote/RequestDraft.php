@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Quote;
 
-final class RequestDraft extends \Dmorenof\SdkRuntime\DTO
+final class RequestDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cart',

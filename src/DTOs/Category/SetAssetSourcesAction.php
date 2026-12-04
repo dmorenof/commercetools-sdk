@@ -32,7 +32,7 @@ final class SetAssetSourcesAction extends \CommercetoolsSDK\DTOs\Category\Update
         match ($name) {
             'assetId' => is_string($value) ? $this->assetId = $value : parent::assignMember($name, $value),
             'assetKey' => is_string($value) ? $this->assetKey = $value : parent::assignMember($name, $value),
-            'sources' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sources = new \CommercetoolsSDK\Collections\Asset\SourcesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Asset\Source::class)) : parent::assignMember($name, $value),
+            'sources' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sources = new \CommercetoolsSDK\Collections\Asset\SourcesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Asset\Source::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

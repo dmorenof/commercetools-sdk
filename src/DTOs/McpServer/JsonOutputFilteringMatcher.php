@@ -11,7 +11,7 @@ namespace CommercetoolsSDK\DTOs\McpServer;
  * - `fieldNames`: exact field name at any depth, for example `password`. Matched case-sensitively.
  * - `fieldNameContains`: substring of a field name at any depth, for example `secret` catching `clientSecret`. Matched case-insensitively to widen the net.
  */
-final class JsonOutputFilteringMatcher extends \Dmorenof\SdkRuntime\DTO
+final class JsonOutputFilteringMatcher extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Substrings to match against field names at any depth, for example `secret`. Matched case-insensitively.

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Product;
 /**
  * Polymorphic base type for Product Variant Selections. The actual type is determined by the `type` field.
  */
-class VariantSelection extends \Dmorenof\SdkRuntime\DTO
+class VariantSelection extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

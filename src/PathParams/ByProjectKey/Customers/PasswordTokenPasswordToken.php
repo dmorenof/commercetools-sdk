@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\Customers;
 
-final class PasswordTokenPasswordToken extends \Dmorenof\SdkRuntime\DTO
+final class PasswordTokenPasswordToken extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'passwordToken',

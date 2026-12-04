@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Attribute;
 /**
  * Specify the Attribute to be created with the [ProductTypeDraft](ctp:api:type:ProductTypeDraft).
  */
-final class DefinitionDraft extends \Dmorenof\SdkRuntime\DTO
+final class DefinitionDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'isRequired',

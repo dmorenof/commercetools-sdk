@@ -8,7 +8,7 @@ namespace CommercetoolsSDK\DTOs\Variant;
  * A lightweight representation of a [Product's](ctp:api:type:Product) Variants with only the requested Attributes and minimal availability data.
  * Designed for building attribute selectors on product detail pages (PDPs).
  */
-final class Attributes extends \Dmorenof\SdkRuntime\DTO
+final class Attributes extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'attributes',
@@ -37,10 +37,10 @@ final class Attributes extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \CommercetoolsSDK\Collections\Variant\Attributes\AttributesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Variant\AttributesAttributeMetadata::class)) : parent::assignMember($name, $value),
+            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \CommercetoolsSDK\Collections\Variant\Attributes\AttributesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Variant\AttributesAttributeMetadata::class)) : parent::assignMember($name, $value),
             'productId' => is_string($value) ? $this->productId = $value : parent::assignMember($name, $value),
             'productKey' => is_string($value) ? $this->productKey = $value : parent::assignMember($name, $value),
-            'variants' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->variants = new \CommercetoolsSDK\Collections\Variant\Attributes\VariantsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Variant\AttributesVariant::class)) : parent::assignMember($name, $value),
+            'variants' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->variants = new \CommercetoolsSDK\Collections\Variant\Attributes\VariantsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Variant\AttributesVariant::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

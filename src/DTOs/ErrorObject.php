@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Represents a single error. Multiple errors may be included in an [ErrorResponse](ctp:api:type:ErrorResponse).
  */
-class ErrorObject extends \Dmorenof\SdkRuntime\DTO
+class ErrorObject extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'code',

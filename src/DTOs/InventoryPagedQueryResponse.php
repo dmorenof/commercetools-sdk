@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs;
 
-final class InventoryPagedQueryResponse extends \Dmorenof\SdkRuntime\DTO
+final class InventoryPagedQueryResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

@@ -9,7 +9,7 @@ namespace CommercetoolsSDK\DTOs\Cart;
  * Provides metadata about when the lock was created and which
  * [API Client](ctp:api:type:ApiClient) initiated it.
  */
-final class Lock extends \Dmorenof\SdkRuntime\DTO
+final class Lock extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'clientId',

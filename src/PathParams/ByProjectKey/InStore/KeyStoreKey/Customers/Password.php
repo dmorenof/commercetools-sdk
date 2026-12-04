@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\InStore\KeyStoreKey\Customers;
 
-final class Password extends \Dmorenof\SdkRuntime\DTO
+final class Password extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'projectKey',

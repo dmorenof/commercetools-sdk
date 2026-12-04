@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\InStore\KeyStoreKey\Customers\Email;
 
-final class Confirm extends \Dmorenof\SdkRuntime\DTO
+final class Confirm extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'projectKey',

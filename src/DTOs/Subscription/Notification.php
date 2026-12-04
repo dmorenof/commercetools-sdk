@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Subscription;
 /**
  * All payloads for the [PlatformFormat](ctp:api:type:PlatformFormat) share these common fields.
  */
-class Notification extends \Dmorenof\SdkRuntime\DTO
+class Notification extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'notificationType',

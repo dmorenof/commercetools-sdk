@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Asset;
 /**
  * Representation of an [Asset](#asset) in a specific format, for example a video in a certain encoding, or an image in a certain resolution.
  */
-final class Source extends \Dmorenof\SdkRuntime\DTO
+final class Source extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'uri',

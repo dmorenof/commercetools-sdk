@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\GetParams\ByProjectKey\InStore\KeyStoreKey\Carts;
 
-final class CustomerIdCustomerId extends \Dmorenof\SdkRuntime\DTO
+final class CustomerIdCustomerId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

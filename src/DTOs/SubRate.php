@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * It is used to calculate the [taxPortions](/api/projects/carts#taxedprice) field in a Cart or Order.
  */
-final class SubRate extends \Dmorenof\SdkRuntime\DTO
+final class SubRate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

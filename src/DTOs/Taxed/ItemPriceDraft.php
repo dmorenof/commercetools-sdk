@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Taxed;
 
-final class ItemPriceDraft extends \Dmorenof\SdkRuntime\DTO
+final class ItemPriceDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'totalGross',

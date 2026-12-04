@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Import;
 /**
  * The `data` of the [Import Validation Failed Event](ctp:api:type:ImportValidationFailedEvent).
  */
-final class ValidationFailedEventData extends \Dmorenof\SdkRuntime\DTO
+final class ValidationFailedEventData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

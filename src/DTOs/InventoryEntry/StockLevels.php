@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\InventoryEntry;
 /**
  * Stock level thresholds for an [InventoryEntry](ctp:api:type:InventoryEntry) that trigger Messages when stock levels reach certain points. For more information, see [Stock level notifications](/api/inventory-overview#stock-level-notifications).
  */
-final class StockLevels extends \Dmorenof\SdkRuntime\DTO
+final class StockLevels extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reorderPoint' => [

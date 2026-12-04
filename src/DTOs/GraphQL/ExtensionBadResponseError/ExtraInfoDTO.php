@@ -7,6 +7,6 @@ namespace CommercetoolsSDK\DTOs\GraphQL\ExtensionBadResponseError;
 /**
  * Any information that should be returned to the API caller.
  */
-final class ExtraInfoDTO extends \Dmorenof\SdkRuntime\DTO
+final class ExtraInfoDTO extends \SDKGenerator\Runtime\DTO
 {
 }

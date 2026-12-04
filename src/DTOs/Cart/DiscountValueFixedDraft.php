@@ -32,7 +32,7 @@ final class DiscountValueFixedDraft extends \CommercetoolsSDK\DTOs\Cart\Discount
     {
         match ($name) {
             'applicationMode' => is_string($value) ? $this->applicationMode = \CommercetoolsSDK\Enums\Cart\DiscountValueFixedDraft\ApplicationModeEnum::from($value) : parent::assignMember($name, $value),
-            'money' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->money = new \CommercetoolsSDK\Collections\Cart\DiscountValueFixedDraft\MoneyCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\TypedMoneyDraft::class)) : parent::assignMember($name, $value),
+            'money' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->money = new \CommercetoolsSDK\Collections\Cart\DiscountValueFixedDraft\MoneyCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\TypedMoneyDraft::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

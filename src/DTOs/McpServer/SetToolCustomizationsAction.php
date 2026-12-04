@@ -22,7 +22,7 @@ final class SetToolCustomizationsAction extends \CommercetoolsSDK\DTOs\McpServer
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'toolCustomizations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->toolCustomizations = new \CommercetoolsSDK\Collections\CommerceMcpServerConfig\ToolCustomizationsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ToolCustomization::class)) : parent::assignMember($name, $value),
+            'toolCustomizations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->toolCustomizations = new \CommercetoolsSDK\Collections\CommerceMcpServerConfig\ToolCustomizationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ToolCustomization::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

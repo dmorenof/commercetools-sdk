@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Defines how the next orders are going to be skipped.
  */
-class SkipConfiguration extends \Dmorenof\SdkRuntime\DTO
+class SkipConfiguration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

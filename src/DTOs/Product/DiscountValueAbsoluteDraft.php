@@ -24,7 +24,7 @@ final class DiscountValueAbsoluteDraft extends \CommercetoolsSDK\DTOs\Product\Di
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'money' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->money = new \CommercetoolsSDK\Collections\Cart\DiscountValueAbsoluteDraft\MoneyCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Money::class)) : parent::assignMember($name, $value),
+            'money' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->money = new \CommercetoolsSDK\Collections\Cart\DiscountValueAbsoluteDraft\MoneyCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Money::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs;
 
-final class Project extends \Dmorenof\SdkRuntime\DTO
+final class Project extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'carts',

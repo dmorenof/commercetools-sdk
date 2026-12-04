@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Discount;
 
-final class OnTotalPrice extends \Dmorenof\SdkRuntime\DTO
+final class OnTotalPrice extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'discountedAmount',
@@ -22,7 +22,7 @@ final class OnTotalPrice extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'includedDiscounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->includedDiscounts = new \CommercetoolsSDK\Collections\Discount\OnTotalPrice\IncludedDiscountsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Discounted\TotalPricePortion::class)) : parent::assignMember($name, $value),
+            'includedDiscounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->includedDiscounts = new \CommercetoolsSDK\Collections\Discount\OnTotalPrice\IncludedDiscountsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Discounted\TotalPricePortion::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

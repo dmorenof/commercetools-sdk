@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PostParams\ByProjectKey\InStore\KeyStoreKey;
 
-final class CartDiscounts extends \Dmorenof\SdkRuntime\DTO
+final class CartDiscounts extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Used for [replicating an existing Cart](ctp:api:endpoint:/{projectKey}/carts/replicate:POST) or Order.
  */
-final class ReplicaCartDraft extends \Dmorenof\SdkRuntime\DTO
+final class ReplicaCartDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'reference',

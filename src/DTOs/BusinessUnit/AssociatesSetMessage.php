@@ -29,7 +29,7 @@ final class AssociatesSetMessage extends \CommercetoolsSDK\DTOs\Message
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'associates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->associates = new \CommercetoolsSDK\Collections\BusinessUnit\AssociatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Associate::class)) : parent::assignMember($name, $value),
+            'associates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->associates = new \CommercetoolsSDK\Collections\BusinessUnit\AssociatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Associate::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

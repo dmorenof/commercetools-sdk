@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Product;
 /**
  * The query parameters used for the deprecated [data integration with Product Projection parameters](/api/deprecations-and-removals#product-projection-parameters) in Product Search.
  */
-final class SearchProjectionParams extends \Dmorenof\SdkRuntime\DTO
+final class SearchProjectionParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Expands a `value` of type [Reference](ctp:api:type:Reference) in a [ProductProjection](ctp:api:type:ProductProjection).

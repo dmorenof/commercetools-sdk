@@ -41,7 +41,7 @@ final class TypeChangeLocalizedEnumValueOrderAction extends \CommercetoolsSDK\DT
     {
         match ($name) {
             'attributeName' => is_string($value) ? $this->attributeName = $value : parent::assignMember($name, $value),
-            'values' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->values = new \CommercetoolsSDK\Collections\Attribute\LocalizedEnumType\ValuesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Attribute\LocalizedEnumValue::class)) : parent::assignMember($name, $value),
+            'values' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->values = new \CommercetoolsSDK\Collections\Attribute\LocalizedEnumType\ValuesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Attribute\LocalizedEnumValue::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

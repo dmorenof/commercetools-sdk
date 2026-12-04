@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\Carts;
 
-final class CustomerIdCustomerId extends \Dmorenof\SdkRuntime\DTO
+final class CustomerIdCustomerId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customerId',

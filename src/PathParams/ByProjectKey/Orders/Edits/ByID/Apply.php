@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\Orders\Edits\ByID;
 
-final class Apply extends \Dmorenof\SdkRuntime\DTO
+final class Apply extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ID',

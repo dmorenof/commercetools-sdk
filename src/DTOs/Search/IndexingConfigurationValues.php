@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Search;
 
-final class IndexingConfigurationValues extends \Dmorenof\SdkRuntime\DTO
+final class IndexingConfigurationValues extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Date and time (UTC) the Project was last updated. Only present on Projects last modified after 1 February 2019.

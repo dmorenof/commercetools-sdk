@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Product;
 
-final class SearchMatchingVariants extends \Dmorenof\SdkRuntime\DTO
+final class SearchMatchingVariants extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'allMatched',
@@ -30,7 +30,7 @@ final class SearchMatchingVariants extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'allMatched' => is_bool($value) ? $this->allMatched = $value : parent::assignMember($name, $value),
-            'matchedVariants' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->matchedVariants = new \CommercetoolsSDK\Collections\Product\SearchMatchingVariants\MatchedVariantsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Product\SearchMatchingVariantEntry::class)) : parent::assignMember($name, $value),
+            'matchedVariants' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->matchedVariants = new \CommercetoolsSDK\Collections\Product\SearchMatchingVariants\MatchedVariantsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Product\SearchMatchingVariantEntry::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

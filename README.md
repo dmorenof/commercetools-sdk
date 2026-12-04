@@ -36,7 +36,7 @@ composer require sdk-generator/commercetools-sdk
 use CommercetoolsSDK\ByProjectKey\Categories;
 use CommercetoolsSDK\CommercetoolsComposableCommerceAPISDK;
 use CommercetoolsSDK\Configuration;
-use Dmorenof\SdkRuntime\Security\{OAuth2Client, OAuth2ClientCredentials, OAuth2Endpoints, OAuth2Options, SecurityCredentials};
+use SDKGenerator\Runtime\Security\{OAuth2Client, OAuth2ClientCredentials, OAuth2Endpoints, OAuth2Options, SecurityCredentials};
 
 $region = 'europe-west1.gcp';
 $projectKey = getenv('CTP_PROJECT_KEY') ?: 'my-project';
@@ -71,7 +71,7 @@ The same example is in [examples/quickstart.php](examples/quickstart.php). Every
 ## Handling errors
 
 ```php
-use Dmorenof\SdkRuntime\ApiException;
+use SDKGenerator\Runtime\ApiException;
 
 try {
     // ... any call from the quick start
