@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\GraphQL;
 /**
  * Contains an error message, the location of the code that caused the error, and other information to help you correct the error.
  */
-final class Error extends \Dmorenof\SdkRuntime\DTO
+final class Error extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'extensions',
@@ -35,7 +35,7 @@ final class Error extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'extensions' => $value instanceof \stdClass ? $this->extensions = new \CommercetoolsSDK\DTOs\GraphQL\ErrorObject($value) : parent::assignMember($name, $value),
-            'locations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->locations = new \CommercetoolsSDK\Collections\GraphQL\Error\LocationsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\GraphQL\ErrorLocation::class)) : parent::assignMember($name, $value),
+            'locations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->locations = new \CommercetoolsSDK\Collections\GraphQL\Error\LocationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\GraphQL\ErrorLocation::class)) : parent::assignMember($name, $value),
             'message' => is_string($value) ? $this->message = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

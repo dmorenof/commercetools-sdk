@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs;
 
-class StagedQuoteUpdateAction extends \Dmorenof\SdkRuntime\DTO
+class StagedQuoteUpdateAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

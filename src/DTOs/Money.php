@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Draft object to store money in cent amounts for a specific currency.
  */
-class Money extends \Dmorenof\SdkRuntime\DTO
+class Money extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'centAmount',

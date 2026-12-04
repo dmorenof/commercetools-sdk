@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Search;
 
-final class FilterExpression extends \Dmorenof\SdkRuntime\DTO
+final class FilterExpression extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'filter',

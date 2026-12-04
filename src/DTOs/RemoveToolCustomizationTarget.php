@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Identifies a [tool customization](ctp:api:type:ToolCustomization) to remove by its tool name.
  */
-final class RemoveToolCustomizationTarget extends \Dmorenof\SdkRuntime\DTO
+final class RemoveToolCustomizationTarget extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'tool',

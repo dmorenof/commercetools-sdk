@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Payment;
 
-final class MethodUpdate extends \Dmorenof\SdkRuntime\DTO
+final class MethodUpdate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'actions',

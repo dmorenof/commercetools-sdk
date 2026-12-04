@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Price;
 /**
  * Specifies a Price tier that applies when the minimum quantity for the [LineItem](ctp:api:type:LineItem) of a ProductVariant with the related Price is reached in a Cart.
  */
-final class TierDraft extends \Dmorenof\SdkRuntime\DTO
+final class TierDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'minimumQuantity',

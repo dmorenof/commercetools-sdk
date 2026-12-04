@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Product\SelectionPagedQuery;
 /**
  * [PagedQueryResult](/general-concepts#pagedqueryresult) containing an array of [ProductSelection](ctp:api:type:ProductSelection).
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

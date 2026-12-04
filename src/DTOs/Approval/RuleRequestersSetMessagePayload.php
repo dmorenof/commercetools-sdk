@@ -24,8 +24,8 @@ final class RuleRequestersSetMessagePayload extends \CommercetoolsSDK\DTOs\Messa
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'oldRequesters' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->oldRequesters = new \CommercetoolsSDK\Collections\Approval\RuleRequestersSetMessage\OldRequestersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Rule\Requester::class)) : parent::assignMember($name, $value),
-            'requesters' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->requesters = new \CommercetoolsSDK\Collections\Approval\RuleRequestersSetMessage\OldRequestersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Rule\Requester::class)) : parent::assignMember($name, $value),
+            'oldRequesters' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->oldRequesters = new \CommercetoolsSDK\Collections\Approval\RuleRequestersSetMessage\OldRequestersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Rule\Requester::class)) : parent::assignMember($name, $value),
+            'requesters' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->requesters = new \CommercetoolsSDK\Collections\Approval\RuleRequestersSetMessage\OldRequestersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Rule\Requester::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\Collections\ShoppingList\TextLineItemsArray;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\CommercetoolsSDK\DTOs\Text\LineItem> */
-final class LineItemsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\CommercetoolsSDK\DTOs\Text\LineItem> */
+final class LineItemsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \CommercetoolsSDK\DTOs\Text\LineItem::class;
 }

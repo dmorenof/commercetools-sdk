@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\CheckoutPayment;
 /**
  * Generated when an attempt to refund a payment refund fails in Checkout. This failure indicates that the planned refund amount was not successfully sent to your customer’s account.
  */
-final class RefundFailedEvent extends \Dmorenof\SdkRuntime\DTO
+final class RefundFailedEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

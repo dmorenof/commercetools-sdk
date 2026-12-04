@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Payment\MethodPagedQuery;
 /**
  * [PagedQueryResult](/api/general-concepts#pagedqueryresult) with `results` containing an array of [PaymentMethod](ctp:api:type:PaymentMethod).
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

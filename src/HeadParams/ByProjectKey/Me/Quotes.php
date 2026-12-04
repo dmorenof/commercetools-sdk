@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\HeadParams\ByProjectKey\Me;
 
-final class Quotes extends \Dmorenof\SdkRuntime\DTO
+final class Quotes extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

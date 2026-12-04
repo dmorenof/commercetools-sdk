@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Store;
 
-final class Country extends \Dmorenof\SdkRuntime\DTO
+final class Country extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'code',

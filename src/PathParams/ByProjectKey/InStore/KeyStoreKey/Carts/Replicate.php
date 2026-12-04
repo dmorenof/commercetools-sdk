@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\InStore\KeyStoreKey\Carts;
 
-final class Replicate extends \Dmorenof\SdkRuntime\DTO
+final class Replicate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'projectKey',

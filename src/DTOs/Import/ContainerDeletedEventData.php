@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Import;
 /**
  * The `data` of the [Import Container Deleted Event](ctp:api:type:ImportContainerDeletedEvent).
  */
-final class ContainerDeletedEventData extends \Dmorenof\SdkRuntime\DTO
+final class ContainerDeletedEventData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

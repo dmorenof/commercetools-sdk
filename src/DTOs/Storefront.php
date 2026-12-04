@@ -8,7 +8,7 @@ namespace CommercetoolsSDK\DTOs;
  * Customer-facing URLs and policy links for the Store's storefront.
  * All fields are optional and only present when set.
  */
-final class Storefront extends \Dmorenof\SdkRuntime\DTO
+final class Storefront extends \SDKGenerator\Runtime\DTO
 {
     /**
      * [RFC 6570](https://datatracker.ietf.org/doc/html/rfc6570) URI template for the customer-facing checkout page.

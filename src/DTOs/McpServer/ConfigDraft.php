@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\McpServer;
 /**
  * Connection configuration for creating or updating an MCP Server. The `type` discriminator determines the concrete configuration shape and the set of tools available for this MCP Server. Only [CommerceMcpServerConfigDraft](ctp:api:type:CommerceMcpServerConfigDraft) is supported.
  */
-class ConfigDraft extends \Dmorenof\SdkRuntime\DTO
+class ConfigDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

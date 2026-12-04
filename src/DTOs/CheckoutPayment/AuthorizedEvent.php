@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\CheckoutPayment;
 /**
  * Generated when a payment is successfully authorized in Checkout. This event indicates that the payment has been validated and the amount has been reserved but not yet charged.
  */
-final class AuthorizedEvent extends \Dmorenof\SdkRuntime\DTO
+final class AuthorizedEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

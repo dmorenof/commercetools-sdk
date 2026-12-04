@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Discount;
 
-class TypeCombination extends \Dmorenof\SdkRuntime\DTO
+class TypeCombination extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

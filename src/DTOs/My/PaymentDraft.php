@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\My;
 
-final class PaymentDraft extends \Dmorenof\SdkRuntime\DTO
+final class PaymentDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amountPlanned',

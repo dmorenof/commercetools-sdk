@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Draft object to store money as a fraction of the smallest indivisible unit for a specific currency.
  */
-final class HighPrecisionMoneyDraft extends \Dmorenof\SdkRuntime\DTO
+final class HighPrecisionMoneyDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currencyCode',

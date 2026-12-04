@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Import;
 /**
  * Generated when an [Import Operation](ctp:import:type:ImportOperation) has the `rejected` [ProcessingState](ctp:import:type:ProcessingState).
  */
-final class OperationRejectedEvent extends \Dmorenof\SdkRuntime\DTO
+final class OperationRejectedEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

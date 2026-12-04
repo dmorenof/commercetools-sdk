@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Represents a financial transaction typically created as a result of a notification from the payment service.
  */
-final class Transaction extends \Dmorenof\SdkRuntime\DTO
+final class Transaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

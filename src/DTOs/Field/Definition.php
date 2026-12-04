@@ -8,7 +8,7 @@ namespace CommercetoolsSDK\DTOs\Field;
  * Defines a [Custom Field](/api/projects/custom-fields) and its meta-information.
  * This FieldDefinition is similar to an [AttributeDefinition](ctp:api:type:AttributeDefinition) of [Product Types](/api/projects/productTypes).
  */
-final class Definition extends \Dmorenof\SdkRuntime\DTO
+final class Definition extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'label',

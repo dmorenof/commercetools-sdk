@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\HeadParams\ByProjectKey\InStore\KeyStoreKey;
 
-final class StagedQuotes extends \Dmorenof\SdkRuntime\DTO
+final class StagedQuotes extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

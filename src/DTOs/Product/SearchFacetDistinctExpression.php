@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Product;
 
-final class SearchFacetDistinctExpression extends \Dmorenof\SdkRuntime\DTO
+final class SearchFacetDistinctExpression extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'distinct',

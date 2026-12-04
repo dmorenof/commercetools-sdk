@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs;
 
-final class StagedPriceDraft extends \Dmorenof\SdkRuntime\DTO
+final class StagedPriceDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'value',

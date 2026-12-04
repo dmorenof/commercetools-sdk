@@ -21,7 +21,7 @@ final class SetChangesAction extends \CommercetoolsSDK\DTOs\Subscription\UpdateA
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'changes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->changes = new \CommercetoolsSDK\Collections\Subscription\ChangesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ChangeSubscription::class)) : parent::assignMember($name, $value),
+            'changes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->changes = new \CommercetoolsSDK\Collections\Subscription\ChangesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ChangeSubscription::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

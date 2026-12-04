@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Product;
 
-class SearchFacetResult extends \Dmorenof\SdkRuntime\DTO
+class SearchFacetResult extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

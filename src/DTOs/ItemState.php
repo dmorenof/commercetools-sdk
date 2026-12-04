@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs;
 
-final class ItemState extends \Dmorenof\SdkRuntime\DTO
+final class ItemState extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'quantity',

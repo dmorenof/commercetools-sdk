@@ -8,7 +8,7 @@ namespace CommercetoolsSDK\DTOs;
  * Estimated time window during which a shipment is expected to be delivered.
  * The window is anchored to the selected Shipping Method and the shipping destination.
  */
-final class EstimatedDelivery extends \Dmorenof\SdkRuntime\DTO
+final class EstimatedDelivery extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Date and time (UTC) of the earliest expected delivery.

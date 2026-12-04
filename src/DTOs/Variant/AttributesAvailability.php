@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Variant;
 /**
  * Lightweight availability information for a Variant. Present only if [InventoryEntries](ctp:api:type:InventoryEntry) exist for the Variant's SKU.
  */
-final class AttributesAvailability extends \Dmorenof\SdkRuntime\DTO
+final class AttributesAvailability extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Number of items of this Variant that are in stock.

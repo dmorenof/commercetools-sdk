@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs;
 
-final class ShippingRate extends \Dmorenof\SdkRuntime\DTO
+final class ShippingRate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'price',

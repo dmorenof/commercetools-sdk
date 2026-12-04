@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Variant;
 /**
  * A lightweight reference containing the `id` and updated `version` of a Variant after a successful bulk update.
  */
-final class BulkUpdateResource extends \Dmorenof\SdkRuntime\DTO
+final class BulkUpdateResource extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Custom;
 
-final class ObjectDraft extends \Dmorenof\SdkRuntime\DTO
+final class ObjectDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'container',

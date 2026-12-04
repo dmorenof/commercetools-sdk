@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\My;
 
-class BusinessUnitUpdateAction extends \Dmorenof\SdkRuntime\DTO
+class BusinessUnitUpdateAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

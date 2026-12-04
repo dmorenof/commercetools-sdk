@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\CheckoutPayment;
 /**
  * Generated when a payment is successfully charged in Checkout. This event indicates that the authorized amount has been successfully debited from your customer's account.
  */
-final class ChargedEvent extends \Dmorenof\SdkRuntime\DTO
+final class ChargedEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

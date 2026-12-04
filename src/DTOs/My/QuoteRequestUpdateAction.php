@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\My;
 
-final class QuoteRequestUpdateAction extends \Dmorenof\SdkRuntime\DTO
+final class QuoteRequestUpdateAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

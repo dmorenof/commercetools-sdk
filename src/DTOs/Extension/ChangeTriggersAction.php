@@ -22,7 +22,7 @@ final class ChangeTriggersAction extends \CommercetoolsSDK\DTOs\Extension\Update
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'triggers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->triggers = new \CommercetoolsSDK\Collections\Extension\TriggersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Extension\Trigger::class)) : parent::assignMember($name, $value),
+            'triggers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->triggers = new \CommercetoolsSDK\Collections\Extension\TriggersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Extension\Trigger::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

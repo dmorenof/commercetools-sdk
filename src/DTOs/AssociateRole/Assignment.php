@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\AssociateRole;
 
-final class Assignment extends \Dmorenof\SdkRuntime\DTO
+final class Assignment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'associateRole',

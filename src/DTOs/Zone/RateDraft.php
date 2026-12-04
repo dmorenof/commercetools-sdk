@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Zone;
 
-final class RateDraft extends \Dmorenof\SdkRuntime\DTO
+final class RateDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'shippingRates',
@@ -20,7 +20,7 @@ final class RateDraft extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'shippingRates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->shippingRates = new \CommercetoolsSDK\Collections\Zone\RateDraft\ShippingRatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ShippingRateDraft::class)) : parent::assignMember($name, $value),
+            'shippingRates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->shippingRates = new \CommercetoolsSDK\Collections\Zone\RateDraft\ShippingRatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ShippingRateDraft::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

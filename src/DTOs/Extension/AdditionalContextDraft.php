@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Extension;
 /**
  * Draft for [ExtensionAdditionalContext](ctp:api:type:ExtensionAdditionalContext).
  */
-final class AdditionalContextDraft extends \Dmorenof\SdkRuntime\DTO
+final class AdditionalContextDraft extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Whether the payload sent to the API Extension should include an [`oldResource`](ctp:api:type:ExtensionInput) field with the state of the resource before the update.

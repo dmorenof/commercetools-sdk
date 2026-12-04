@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\McpServer;
 /**
  * Update payload for an MCP Server. Specifies the expected version and the update actions to apply.
  */
-final class Update extends \Dmorenof\SdkRuntime\DTO
+final class Update extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'actions',

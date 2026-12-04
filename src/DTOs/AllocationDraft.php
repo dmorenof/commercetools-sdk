@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Draft type that stores the share of the Order total that a [PaymentAllocationDraft](ctp:api:type:PaymentAllocationDraft) covers.
  */
-class AllocationDraft extends \Dmorenof\SdkRuntime\DTO
+class AllocationDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Order;
 /**
  * A snapshot of an Order at the time it was imported.
  */
-final class ImportDraft extends \Dmorenof\SdkRuntime\DTO
+final class ImportDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'totalPrice',
@@ -100,12 +100,12 @@ final class ImportDraft extends \Dmorenof\SdkRuntime\DTO
             'completedAt' => is_string($value) ? $this->completedAt = $value : parent::assignMember($name, $value),
             'country' => is_string($value) ? $this->country = $value : parent::assignMember($name, $value),
             'custom' => $value instanceof \stdClass ? $this->custom = new \CommercetoolsSDK\DTOs\Custom\FieldsDraft($value) : parent::assignMember($name, $value),
-            'customLineItems' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->customLineItems = new \CommercetoolsSDK\Collections\Order\ImportDraft\LineItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Custom\LineItemImportDraft::class)) : parent::assignMember($name, $value),
+            'customLineItems' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->customLineItems = new \CommercetoolsSDK\Collections\Order\ImportDraft\LineItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Custom\LineItemImportDraft::class)) : parent::assignMember($name, $value),
             'customerEmail' => is_string($value) ? $this->customerEmail = $value : parent::assignMember($name, $value),
             'customerId' => is_string($value) ? $this->customerId = $value : parent::assignMember($name, $value),
             'inventoryMode' => is_string($value) ? $this->inventoryMode = \CommercetoolsSDK\Enums\Order\ImportDraft\InventoryModeEnum::from($value) : parent::assignMember($name, $value),
-            'itemShippingAddresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->itemShippingAddresses = new \CommercetoolsSDK\Collections\BusinessUnit\Draft\AddressesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Base\Address::class)) : parent::assignMember($name, $value),
-            'lineItems' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->lineItems = new \CommercetoolsSDK\Collections\Order\ImportDraft\LineItemsArray\LineItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\LineItem\ImportDraft::class)) : parent::assignMember($name, $value),
+            'itemShippingAddresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->itemShippingAddresses = new \CommercetoolsSDK\Collections\BusinessUnit\Draft\AddressesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Base\Address::class)) : parent::assignMember($name, $value),
+            'lineItems' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->lineItems = new \CommercetoolsSDK\Collections\Order\ImportDraft\LineItemsArray\LineItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\LineItem\ImportDraft::class)) : parent::assignMember($name, $value),
             'orderNumber' => is_string($value) ? $this->orderNumber = $value : parent::assignMember($name, $value),
             'orderState' => is_string($value) ? $this->orderState = \CommercetoolsSDK\Enums\Order\ImportDraft\OrderStateEnum::from($value) : parent::assignMember($name, $value),
             'origin' => is_string($value) ? $this->origin = \CommercetoolsSDK\Enums\Order\ImportDraft\OriginEnum::from($value) : parent::assignMember($name, $value),

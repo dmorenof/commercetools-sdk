@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Approval;
 
-final class RuleDraft extends \Dmorenof\SdkRuntime\DTO
+final class RuleDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'approvers',
@@ -67,7 +67,7 @@ final class RuleDraft extends \Dmorenof\SdkRuntime\DTO
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'predicate' => is_string($value) ? $this->predicate = $value : parent::assignMember($name, $value),
-            'requesters' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->requesters = new \CommercetoolsSDK\Collections\Approval\RuleDraft\RequestersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Rule\RequesterDraft::class)) : parent::assignMember($name, $value),
+            'requesters' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->requesters = new \CommercetoolsSDK\Collections\Approval\RuleDraft\RequestersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Rule\RequesterDraft::class)) : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \CommercetoolsSDK\Enums\Approval\RuleStatus::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

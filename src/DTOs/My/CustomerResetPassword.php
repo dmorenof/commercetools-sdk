@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\My;
 
-final class CustomerResetPassword extends \Dmorenof\SdkRuntime\DTO
+final class CustomerResetPassword extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'newPassword',

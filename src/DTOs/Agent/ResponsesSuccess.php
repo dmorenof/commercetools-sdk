@@ -13,7 +13,7 @@ namespace CommercetoolsSDK\DTOs\Agent;
  * - [AgentResponsesQuoteRequestSuccess](ctp:api:type:AgentResponsesQuoteRequestSuccess) when a [QuoteRequest](ctp:api:type:QuoteRequest) was created
  * - [AgentResponsesShoppingListSuccess](ctp:api:type:AgentResponsesShoppingListSuccess) when a [ShoppingList](ctp:api:type:ShoppingList) was created
  */
-class ResponsesSuccess extends \Dmorenof\SdkRuntime\DTO
+class ResponsesSuccess extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'entityType',

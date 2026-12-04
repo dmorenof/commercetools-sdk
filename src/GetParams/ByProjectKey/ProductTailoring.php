@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\GetParams\ByProjectKey;
 
-final class ProductTailoring extends \Dmorenof\SdkRuntime\DTO
+final class ProductTailoring extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

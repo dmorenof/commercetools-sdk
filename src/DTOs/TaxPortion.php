@@ -9,7 +9,7 @@ namespace CommercetoolsSDK\DTOs;
  * If a Tax Rate has [SubRates](ctp:api:type:SubRate), they are used and can be identified by name.
  * Tax portions from Line Items with the same `rate` and `name` are accumulated to the same tax portion.
  */
-final class TaxPortion extends \Dmorenof\SdkRuntime\DTO
+final class TaxPortion extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

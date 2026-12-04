@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Customer;
 
-final class IndexingProgress extends \Dmorenof\SdkRuntime\DTO
+final class IndexingProgress extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'estimatedTotal',

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Approver;
 /**
  * Describes the order in which [Associates](ctp:api:type:Associate) can approve the matched [Order](ctp:api:type:Order).
  */
-final class Hierarchy extends \Dmorenof\SdkRuntime\DTO
+final class Hierarchy extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'tiers',
@@ -33,7 +33,7 @@ final class Hierarchy extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'tiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiers = new \CommercetoolsSDK\Collections\Approver\Hierarchy\TiersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Approver\Conjunction::class)) : parent::assignMember($name, $value),
+            'tiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiers = new \CommercetoolsSDK\Collections\Approver\Hierarchy\TiersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Approver\Conjunction::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

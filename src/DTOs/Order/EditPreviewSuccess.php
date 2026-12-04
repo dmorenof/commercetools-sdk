@@ -24,7 +24,7 @@ final class EditPreviewSuccess extends \CommercetoolsSDK\DTOs\Order\EditResult
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'messagePayloads' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messagePayloads = new \CommercetoolsSDK\Collections\Order\EditPreviewSuccess\MessagePayloadsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Message\Payload::class)) : parent::assignMember($name, $value),
+            'messagePayloads' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messagePayloads = new \CommercetoolsSDK\Collections\Order\EditPreviewSuccess\MessagePayloadsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Message\Payload::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

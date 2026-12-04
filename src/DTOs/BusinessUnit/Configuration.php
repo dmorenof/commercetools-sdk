@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\BusinessUnit;
 
-final class Configuration extends \Dmorenof\SdkRuntime\DTO
+final class Configuration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'myBusinessUnitStatusOnCreation',

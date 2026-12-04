@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\ShoppingList;
 /**
  * The [ProductVariant](ctp:api:type:ProductVariant) to be included in the ShoppingListLineItem must be specified using the `productID` and `variantID`, or by the `sku`.
  */
-final class LineItemDraft extends \Dmorenof\SdkRuntime\DTO
+final class LineItemDraft extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'key' => [

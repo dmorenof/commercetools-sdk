@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Agent\ResponsesError;
 /**
  * Error response from a [/responses](/api/projects/intake#create-a-cart-quote-request-or-shopping-list) request. Extends [ErrorResponse](ctp:api:type:ErrorResponse) with a `threadId` for support.
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'errors',
@@ -48,7 +48,7 @@ final class Response extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \CommercetoolsSDK\Collections\Agent\ResponsesError\Response\ErrorsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ErrorObject::class)) : parent::assignMember($name, $value),
+            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \CommercetoolsSDK\Collections\Agent\ResponsesError\Response\ErrorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ErrorObject::class)) : parent::assignMember($name, $value),
             'message' => is_string($value) ? $this->message = $value : parent::assignMember($name, $value),
             'statusCode' => is_int($value) ? $this->statusCode = $value : parent::assignMember($name, $value),
             'threadId' => is_string($value) ? $this->threadId = $value : parent::assignMember($name, $value),

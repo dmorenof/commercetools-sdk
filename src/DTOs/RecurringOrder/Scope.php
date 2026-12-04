@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\RecurringOrder;
 /**
  * Indicates the scope of Cart Discounts for recurring Orders.
  */
-class Scope extends \Dmorenof\SdkRuntime\DTO
+class Scope extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

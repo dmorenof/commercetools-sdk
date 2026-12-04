@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\AssociateRole;
 /**
  * [KeyReference](ctp:api:type:KeyReference) to an [AssociateRole](ctp:api:type:AssociateRole).
  */
-final class KeyReference extends \Dmorenof\SdkRuntime\DTO
+final class KeyReference extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

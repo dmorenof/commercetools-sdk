@@ -9,7 +9,7 @@ namespace CommercetoolsSDK\DTOs\Base;
  * Depending on the read or write action, it can be either [Address](ctp:api:type:Address) or [AddressDraft](ctp:api:type:AddressDraft) that
  * only differ in the data type for the optional `custom` field.
  */
-class Address extends \Dmorenof\SdkRuntime\DTO
+class Address extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

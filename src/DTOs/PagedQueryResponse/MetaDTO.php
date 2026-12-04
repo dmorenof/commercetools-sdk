@@ -7,6 +7,6 @@ namespace CommercetoolsSDK\DTOs\PagedQueryResponse;
 /**
  * Object containing supplementary information about the results.
  */
-final class MetaDTO extends \Dmorenof\SdkRuntime\DTO
+final class MetaDTO extends \SDKGenerator\Runtime\DTO
 {
 }

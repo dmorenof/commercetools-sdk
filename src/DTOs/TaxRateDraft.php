@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs;
 
-final class TaxRateDraft extends \Dmorenof\SdkRuntime\DTO
+final class TaxRateDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',
@@ -86,7 +86,7 @@ final class TaxRateDraft extends \Dmorenof\SdkRuntime\DTO
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'state' => is_string($value) ? $this->state = $value : parent::assignMember($name, $value),
-            'subRates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->subRates = new \CommercetoolsSDK\Collections\External\TaxRateDraft\SubRatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\SubRate::class)) : parent::assignMember($name, $value),
+            'subRates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->subRates = new \CommercetoolsSDK\Collections\External\TaxRateDraft\SubRatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\SubRate::class)) : parent::assignMember($name, $value),
             'taxRoundingTarget' => is_string($value) ? $this->taxRoundingTarget = \CommercetoolsSDK\Enums\TaxRateDraft\RoundingTargetEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

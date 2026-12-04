@@ -10,7 +10,7 @@ namespace CommercetoolsSDK\DTOs\My;
  * The `anonymousId` is determined by a [token for an anonymous session](ctp:api:type:AnonymousSession) and
  * automatically set on the resulting [Cart](ctp:api:type:Cart).
  */
-final class CartDraft extends \Dmorenof\SdkRuntime\DTO
+final class CartDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',
@@ -98,8 +98,8 @@ final class CartDraft extends \Dmorenof\SdkRuntime\DTO
             'deleteDaysAfterLastModification' => is_int($value) ? $this->deleteDaysAfterLastModification = $value : parent::assignMember($name, $value),
             'discountCodes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->discountCodes = new \CommercetoolsSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
             'inventoryMode' => is_string($value) ? $this->inventoryMode = \CommercetoolsSDK\Enums\My\CartDraft\InventoryModeEnum::from($value) : parent::assignMember($name, $value),
-            'itemShippingAddresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->itemShippingAddresses = new \CommercetoolsSDK\Collections\BusinessUnit\Draft\AddressesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Base\Address::class)) : parent::assignMember($name, $value),
-            'lineItems' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->lineItems = new \CommercetoolsSDK\Collections\My\CartDraft\LineItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\My\LineItemDraft::class)) : parent::assignMember($name, $value),
+            'itemShippingAddresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->itemShippingAddresses = new \CommercetoolsSDK\Collections\BusinessUnit\Draft\AddressesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Base\Address::class)) : parent::assignMember($name, $value),
+            'lineItems' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->lineItems = new \CommercetoolsSDK\Collections\My\CartDraft\LineItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\My\LineItemDraft::class)) : parent::assignMember($name, $value),
             'locale' => is_string($value) ? $this->locale = $value : parent::assignMember($name, $value),
             'shippingAddress' => $value instanceof \stdClass ? $this->shippingAddress = new \CommercetoolsSDK\DTOs\Base\Address($value) : parent::assignMember($name, $value),
             'shippingMode' => is_string($value) ? $this->shippingMode = \CommercetoolsSDK\Enums\My\CartDraft\ShippingModeEnum::from($value) : parent::assignMember($name, $value),

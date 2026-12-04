@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Represents a warning related to the returned response.
  */
-class WarningObject extends \Dmorenof\SdkRuntime\DTO
+class WarningObject extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'code',

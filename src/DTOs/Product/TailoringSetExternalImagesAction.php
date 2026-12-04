@@ -34,7 +34,7 @@ final class TailoringSetExternalImagesAction extends \CommercetoolsSDK\DTOs\Prod
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'images' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->images = new \CommercetoolsSDK\Collections\Product\AddVariantAction\ImagesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Image::class)) : parent::assignMember($name, $value),
+            'images' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->images = new \CommercetoolsSDK\Collections\Product\AddVariantAction\ImagesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Image::class)) : parent::assignMember($name, $value),
             'sku' => is_string($value) ? $this->sku = $value : parent::assignMember($name, $value),
             'staged' => is_bool($value) ? $this->staged = $value : parent::assignMember($name, $value),
             'variantId' => is_int($value) ? $this->variantId = $value : parent::assignMember($name, $value),

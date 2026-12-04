@@ -35,7 +35,7 @@ final class CommerceMcpServerConfigDraft extends \CommercetoolsSDK\DTOs\McpServe
         match ($name) {
             'jsonOutputFiltering' => $value instanceof \stdClass ? $this->jsonOutputFiltering = new \CommercetoolsSDK\DTOs\McpServer\JsonOutputFiltering($value) : parent::assignMember($name, $value),
             'majorVersion' => is_string($value) ? $this->majorVersion = \CommercetoolsSDK\Enums\CommerceMcpServerConfigDraft\MajorVersionEnum::from($value) : parent::assignMember($name, $value),
-            'toolCustomizations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->toolCustomizations = new \CommercetoolsSDK\Collections\CommerceMcpServerConfig\ToolCustomizationsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ToolCustomization::class)) : parent::assignMember($name, $value),
+            'toolCustomizations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->toolCustomizations = new \CommercetoolsSDK\Collections\CommerceMcpServerConfig\ToolCustomizationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ToolCustomization::class)) : parent::assignMember($name, $value),
             'toolOutputFormatting' => is_string($value) ? $this->toolOutputFormatting = \CommercetoolsSDK\Enums\McpServer\ToolOutputFormatting::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Object that stores money in cent amounts of a specific currency.
  */
-final class CentPrecisionMoney extends \Dmorenof\SdkRuntime\DTO
+final class CentPrecisionMoney extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'centAmount',

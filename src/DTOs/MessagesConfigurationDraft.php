@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Defines the configuration for the [Messages Query](/api/projects/messages) feature for the Project.
  */
-final class MessagesConfigurationDraft extends \Dmorenof\SdkRuntime\DTO
+final class MessagesConfigurationDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'deleteDaysAfterCreation',

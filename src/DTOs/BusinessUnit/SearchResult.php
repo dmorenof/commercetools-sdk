@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\BusinessUnit;
 
-final class SearchResult extends \Dmorenof\SdkRuntime\DTO
+final class SearchResult extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

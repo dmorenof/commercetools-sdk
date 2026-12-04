@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Extension;
 /**
  * Generic type for destinations.
  */
-class Destination extends \Dmorenof\SdkRuntime\DTO
+class Destination extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

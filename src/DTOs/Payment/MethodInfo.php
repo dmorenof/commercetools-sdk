@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Payment;
 /**
  * Represents a snapshot of the PaymentMethod data used for a Payment.
  */
-final class MethodInfo extends \Dmorenof\SdkRuntime\DTO
+final class MethodInfo extends \SDKGenerator\Runtime\DTO
 {
     public \CommercetoolsSDK\DTOs\Custom\Fields $custom;
     /**

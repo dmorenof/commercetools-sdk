@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Draft type that stores the data to create a [RecurringPaymentConfiguration](ctp:api:type:RecurringPaymentConfiguration).
  */
-final class RecurringPaymentConfigurationDraft extends \Dmorenof\SdkRuntime\DTO
+final class RecurringPaymentConfigurationDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'paymentAllocations',
@@ -23,7 +23,7 @@ final class RecurringPaymentConfigurationDraft extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'paymentAllocations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->paymentAllocations = new \CommercetoolsSDK\Collections\RecurringPaymentConfigurationDraft\PaymentAllocationsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Payment\AllocationDraft::class)) : parent::assignMember($name, $value),
+            'paymentAllocations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->paymentAllocations = new \CommercetoolsSDK\Collections\RecurringPaymentConfigurationDraft\PaymentAllocationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Payment\AllocationDraft::class)) : parent::assignMember($name, $value),
             'paymentStrategy' => is_string($value) ? $this->paymentStrategy = \CommercetoolsSDK\Enums\Payment\Strategy::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

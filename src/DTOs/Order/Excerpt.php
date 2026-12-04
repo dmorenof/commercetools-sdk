@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Order;
 /**
  * Excerpt of the Order extracting the total and the taxed price.
  */
-final class Excerpt extends \Dmorenof\SdkRuntime\DTO
+final class Excerpt extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'totalPrice',

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * This draft type is the alternative to [Money](ctp:api:type:Money).
  */
-final class CentPrecisionMoneyDraft extends \Dmorenof\SdkRuntime\DTO
+final class CentPrecisionMoneyDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currencyCode',

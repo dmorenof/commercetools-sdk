@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Agent\ResponsesMultipart;
 /**
  * `multipart/form-data` body for a [/responses](/api/projects/intake#create-a-cart-quote-request-or-shopping-list) request when files are attached. The JSON fields go in the `payload` part; files go in `files` parts.
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payload',

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * These objects represent information about which [API Client](/api/projects/api-clients) created or modified a resource. For more information, see [Client Logging](/api/general-concepts#client-logging).
  */
-class ClientLogging extends \Dmorenof\SdkRuntime\DTO
+class ClientLogging extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'externalUserId' => [

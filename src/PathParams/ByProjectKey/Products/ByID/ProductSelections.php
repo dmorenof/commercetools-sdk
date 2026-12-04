@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\Products\ByID;
 
-final class ProductSelections extends \Dmorenof\SdkRuntime\DTO
+final class ProductSelections extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ID',

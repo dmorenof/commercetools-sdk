@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\Subscriptions\ByID;
 
-final class Health extends \Dmorenof\SdkRuntime\DTO
+final class Health extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ID',

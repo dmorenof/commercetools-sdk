@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Variant;
 /**
  * Metadata about a requested [Attribute](ctp:api:type:AttributeDefinition), derived from the [ProductType](ctp:api:type:ProductType).
  */
-final class AttributesAttributeMetadata extends \Dmorenof\SdkRuntime\DTO
+final class AttributesAttributeMetadata extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'label',

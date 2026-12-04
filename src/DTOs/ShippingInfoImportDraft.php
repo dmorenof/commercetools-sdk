@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Becomes the `shippingInfo` of the imported Order.
  */
-final class ShippingInfoImportDraft extends \Dmorenof\SdkRuntime\DTO
+final class ShippingInfoImportDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'price',
@@ -38,7 +38,7 @@ final class ShippingInfoImportDraft extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'deliveries' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->deliveries = new \CommercetoolsSDK\Collections\Cart\AddCustomShippingMethodAction\DeliveriesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Delivery\Draft::class)) : parent::assignMember($name, $value),
+            'deliveries' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->deliveries = new \CommercetoolsSDK\Collections\Cart\AddCustomShippingMethodAction\DeliveriesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Delivery\Draft::class)) : parent::assignMember($name, $value),
             'discountedPrice' => $value instanceof \stdClass ? $this->discountedPrice = new \CommercetoolsSDK\DTOs\Discounted\LineItemPriceDraft($value) : parent::assignMember($name, $value),
             'price' => $value instanceof \stdClass ? $this->price = new \CommercetoolsSDK\DTOs\Money($value) : parent::assignMember($name, $value),
             'shippingMethodName' => is_string($value) ? $this->shippingMethodName = $value : parent::assignMember($name, $value),

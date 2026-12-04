@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Review;
 /**
  * When creating a new Review, at least one of `title`, `text` or `rating` should be set.
  */
-final class Draft extends \Dmorenof\SdkRuntime\DTO
+final class Draft extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'rating' => [

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\GraphQL;
 /**
  * Represents a single error.
  */
-class ErrorObject extends \Dmorenof\SdkRuntime\DTO
+class ErrorObject extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'code',

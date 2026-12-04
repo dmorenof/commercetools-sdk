@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Base representation of an Event containing common fields to all [Event Types](#eventtype).
  */
-final class Event extends \Dmorenof\SdkRuntime\DTO
+final class Event extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

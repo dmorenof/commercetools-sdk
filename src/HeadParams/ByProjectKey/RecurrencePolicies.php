@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\HeadParams\ByProjectKey;
 
-final class RecurrencePolicies extends \Dmorenof\SdkRuntime\DTO
+final class RecurrencePolicies extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

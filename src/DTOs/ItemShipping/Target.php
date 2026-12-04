@@ -10,7 +10,7 @@ namespace CommercetoolsSDK\DTOs\ItemShipping;
  * If multiple shipping addresses are present for a Line Item or Custom Line Item, sub-quantities must be specified.
  * An array of addresses and sub-quantities is stored per Line Item or Custom Line Item.
  */
-final class Target extends \Dmorenof\SdkRuntime\DTO
+final class Target extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'addressKey',

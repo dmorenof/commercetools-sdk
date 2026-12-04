@@ -9,7 +9,7 @@ namespace CommercetoolsSDK\DTOs\Message;
  *
  * For MessageSubscriptions, the format of the payload is [MessageDeliveryPayload](ctp:api:type:MessageDeliveryPayload).
  */
-final class Subscription extends \Dmorenof\SdkRuntime\DTO
+final class Subscription extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'resourceTypeId',

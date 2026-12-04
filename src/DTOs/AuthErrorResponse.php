@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Represents errors related to authentication and authorization in a format conforming to the [OAuth 2.0 specification](https://datatracker.ietf.org/doc/html/rfc6749#section-5.2).
  */
-final class AuthErrorResponse extends \Dmorenof\SdkRuntime\DTO
+final class AuthErrorResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'error',
@@ -42,7 +42,7 @@ final class AuthErrorResponse extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'error' => is_string($value) ? $this->error = $value : parent::assignMember($name, $value),
             'error_description' => is_string($value) ? $this->error_description = $value : parent::assignMember($name, $value),
-            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \CommercetoolsSDK\Collections\Agent\ResponsesError\Response\ErrorsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ErrorObject::class)) : parent::assignMember($name, $value),
+            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \CommercetoolsSDK\Collections\Agent\ResponsesError\Response\ErrorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ErrorObject::class)) : parent::assignMember($name, $value),
             'message' => is_string($value) ? $this->message = $value : parent::assignMember($name, $value),
             'statusCode' => is_int($value) ? $this->statusCode = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

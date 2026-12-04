@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\AssignedProduct;
 
-final class Reference extends \Dmorenof\SdkRuntime\DTO
+final class Reference extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'product',

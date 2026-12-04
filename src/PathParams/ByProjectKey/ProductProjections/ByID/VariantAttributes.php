@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\ProductProjections\ByID;
 
-final class VariantAttributes extends \Dmorenof\SdkRuntime\DTO
+final class VariantAttributes extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ID',

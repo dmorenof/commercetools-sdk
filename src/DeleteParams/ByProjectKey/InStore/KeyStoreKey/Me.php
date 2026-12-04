@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DeleteParams\ByProjectKey\InStore\KeyStoreKey;
 
-final class Me extends \Dmorenof\SdkRuntime\DTO
+final class Me extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'version',

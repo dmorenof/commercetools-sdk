@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\External;
 /**
  * Controls calculation of taxed prices for Line Items, Custom Line Items, and Shipping Methods as explained in [Cart tax calculation](ctp:api:type:CartTaxCalculation).
  */
-final class TaxRateDraft extends \Dmorenof\SdkRuntime\DTO
+final class TaxRateDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',
@@ -68,7 +68,7 @@ final class TaxRateDraft extends \Dmorenof\SdkRuntime\DTO
             'includedInPrice' => is_bool($value) ? $this->includedInPrice = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'state' => is_string($value) ? $this->state = $value : parent::assignMember($name, $value),
-            'subRates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->subRates = new \CommercetoolsSDK\Collections\External\TaxRateDraft\SubRatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\SubRate::class)) : parent::assignMember($name, $value),
+            'subRates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->subRates = new \CommercetoolsSDK\Collections\External\TaxRateDraft\SubRatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\SubRate::class)) : parent::assignMember($name, $value),
             'taxRoundingTarget' => is_string($value) ? $this->taxRoundingTarget = \CommercetoolsSDK\Enums\External\TaxRateDraft\RoundingTargetEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

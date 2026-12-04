@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\RecurrencePolicy;
 
-class Schedule extends \Dmorenof\SdkRuntime\DTO
+class Schedule extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

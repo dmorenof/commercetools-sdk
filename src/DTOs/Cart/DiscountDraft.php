@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Cart;
 
-final class DiscountDraft extends \Dmorenof\SdkRuntime\DTO
+final class DiscountDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cartPredicate',

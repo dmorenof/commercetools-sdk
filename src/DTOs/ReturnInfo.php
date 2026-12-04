@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Stores information about returns connected to an Order.
  */
-final class ReturnInfo extends \Dmorenof\SdkRuntime\DTO
+final class ReturnInfo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'items',

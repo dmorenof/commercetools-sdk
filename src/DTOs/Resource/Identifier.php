@@ -9,7 +9,7 @@ namespace CommercetoolsSDK\DTOs\Resource;
  *
  * Each resource type has its corresponding ResourceIdentifier, like [ChannelResourceIdentifier](ctp:api:type:ChannelResourceIdentifier).
  */
-class Identifier extends \Dmorenof\SdkRuntime\DTO
+class Identifier extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier of the referenced resource. Required if `key` is absent.

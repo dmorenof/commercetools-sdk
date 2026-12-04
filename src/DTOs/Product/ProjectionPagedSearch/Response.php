@@ -8,7 +8,7 @@ namespace CommercetoolsSDK\DTOs\Product\ProjectionPagedSearch;
  * The response returned to a [Product Projection Search](/api/projects/product-projection-search#product-projection-search) request.
  * The object contains the [query results](/api/projects/product-projection-search#query-results) with Product Projections where at least one ProductVariant matches the search query, as well as the [facet results](/api/projects/product-projection-search#facet-results), if requested.
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

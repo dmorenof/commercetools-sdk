@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * The pattern component it used to define a set of units based on some criteria. The criteria depends on the type of component used.
  */
-class PatternComponent extends \Dmorenof\SdkRuntime\DTO
+class PatternComponent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

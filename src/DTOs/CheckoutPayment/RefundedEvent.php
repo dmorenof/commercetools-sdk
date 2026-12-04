@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\CheckoutPayment;
 /**
  * Generated when a payment is successfully refunded in Checkout. This event confirms that the refund has been processed and sent to your customer.
  */
-final class RefundedEvent extends \Dmorenof\SdkRuntime\DTO
+final class RefundedEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

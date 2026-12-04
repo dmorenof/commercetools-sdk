@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Search;
 /**
  * Controls indexing of resources to be provided on high performance read-only search endpoints.
  */
-final class IndexingConfiguration extends \Dmorenof\SdkRuntime\DTO
+final class IndexingConfiguration extends \SDKGenerator\Runtime\DTO
 {
     public \CommercetoolsSDK\DTOs\Search\IndexingConfigurationValues $businessUnits;
     public \CommercetoolsSDK\DTOs\Search\IndexingConfigurationValues $customers;

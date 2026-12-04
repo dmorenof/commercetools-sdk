@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Customer;
 
-final class EmailVerify extends \Dmorenof\SdkRuntime\DTO
+final class EmailVerify extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'tokenValue',

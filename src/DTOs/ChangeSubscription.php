@@ -9,7 +9,7 @@ namespace CommercetoolsSDK\DTOs;
  * [update](ctp:api:type:ResourceUpdatedDeliveryPayload),
  * and [deletion](ctp:api:type:ResourceDeletedDeliveryPayload).
  */
-final class ChangeSubscription extends \Dmorenof\SdkRuntime\DTO
+final class ChangeSubscription extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'resourceTypeId',

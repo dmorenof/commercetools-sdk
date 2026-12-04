@@ -28,7 +28,7 @@ final class ReturnInfoSetMessage extends \CommercetoolsSDK\DTOs\Message
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'returnInfo' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->returnInfo = new \CommercetoolsSDK\Collections\Order\ReturnInfoCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ReturnInfo::class)) : parent::assignMember($name, $value),
+            'returnInfo' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->returnInfo = new \CommercetoolsSDK\Collections\Order\ReturnInfoCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ReturnInfo::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

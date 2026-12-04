@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Custom;
 /**
  * The representation used when creating or updating a [customizable data type](/api/projects/types#resourcetypeid) with Custom Fields.
  */
-final class FieldsDraft extends \Dmorenof\SdkRuntime\DTO
+final class FieldsDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

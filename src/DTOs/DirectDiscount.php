@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Represents a [CartDiscount](ctp:api:type:CartDiscount) that is only associated with a single Cart or Order.
  */
-final class DirectDiscount extends \Dmorenof\SdkRuntime\DTO
+final class DirectDiscount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

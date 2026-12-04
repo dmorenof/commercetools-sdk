@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Payment;
 
-final class StatusDraft extends \Dmorenof\SdkRuntime\DTO
+final class StatusDraft extends \SDKGenerator\Runtime\DTO
 {
     /**
      * External reference that identifies the current status of the Payment.

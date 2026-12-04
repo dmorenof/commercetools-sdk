@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Information that helps track a Parcel.
  */
-final class TrackingData extends \Dmorenof\SdkRuntime\DTO
+final class TrackingData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Name of the carrier that delivers the Parcel.

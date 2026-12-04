@@ -25,7 +25,7 @@ final class UpdateActionsFailedError extends \CommercetoolsSDK\DTOs\ErrorObject
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'extensionErrors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->extensionErrors = new \CommercetoolsSDK\Collections\Extension\BadResponseError\ExtensionErrorsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Extension\Error::class)) : parent::assignMember($name, $value),
+            'extensionErrors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->extensionErrors = new \CommercetoolsSDK\Collections\Extension\BadResponseError\ExtensionErrorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Extension\Error::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Error;
 
-final class ByExtension extends \Dmorenof\SdkRuntime\DTO
+final class ByExtension extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

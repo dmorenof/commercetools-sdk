@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Product;
 /**
  * Values for `from` and `to` must be a number or [DateTime](ctp:api:type:DateTime).
  */
-final class SearchFacetRangesFacetRange extends \Dmorenof\SdkRuntime\DTO
+final class SearchFacetRangesFacetRange extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Starting value of the bucket (inclusive).

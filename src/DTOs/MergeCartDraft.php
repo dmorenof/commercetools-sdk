@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Used for merging an anonymous Cart with a Customer Cart with the [Merge Cart](ctp:api:endpoint:/{projectKey}/carts/customer-id={customerId}/merge:POST) and [Merge Cart in Store](ctp:api:endpoint:/{projectKey}/in-store/key={storeKey}/carts/customer-id={customerId}/merge:POST) endpoints. Either `anonymousCart` or `anonymousId` is required.
  */
-final class MergeCartDraft extends \Dmorenof\SdkRuntime\DTO
+final class MergeCartDraft extends \SDKGenerator\Runtime\DTO
 {
     public \CommercetoolsSDK\DTOs\Cart\ResourceIdentifier $anonymousCart;
     /**

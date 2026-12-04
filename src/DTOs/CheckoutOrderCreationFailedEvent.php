@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Generated when an order creation attempt fails in Checkout. This event includes information about why the order could not be created.
  */
-final class CheckoutOrderCreationFailedEvent extends \Dmorenof\SdkRuntime\DTO
+final class CheckoutOrderCreationFailedEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

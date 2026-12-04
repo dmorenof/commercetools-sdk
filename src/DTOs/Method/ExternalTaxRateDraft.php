@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Method;
 
-final class ExternalTaxRateDraft extends \Dmorenof\SdkRuntime\DTO
+final class ExternalTaxRateDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'shippingMethodKey',

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\ItemShipping;
 /**
  * For order creation and updates, the sum of the `targets` must match the quantity of the Line Items or Custom Line Items.
  */
-final class DetailsDraft extends \Dmorenof\SdkRuntime\DTO
+final class DetailsDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'targets',
@@ -23,7 +23,7 @@ final class DetailsDraft extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'targets' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->targets = new \CommercetoolsSDK\Collections\Cart\ApplyDeltaToCustomLineItemShippingDetailsTargetsAction\TargetsDeltaCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ItemShipping\Target::class)) : parent::assignMember($name, $value),
+            'targets' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->targets = new \CommercetoolsSDK\Collections\Cart\ApplyDeltaToCustomLineItemShippingDetailsTargetsAction\TargetsDeltaCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\ItemShipping\Target::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

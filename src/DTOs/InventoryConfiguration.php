@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Inventory configuration settings for a Project.
  */
-final class InventoryConfiguration extends \Dmorenof\SdkRuntime\DTO
+final class InventoryConfiguration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'releaseExpiredReservations',

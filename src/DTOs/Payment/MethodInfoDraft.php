@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Payment;
 
-final class MethodInfoDraft extends \Dmorenof\SdkRuntime\DTO
+final class MethodInfoDraft extends \SDKGenerator\Runtime\DTO
 {
     public \CommercetoolsSDK\DTOs\Custom\FieldsDraft $custom;
     /**

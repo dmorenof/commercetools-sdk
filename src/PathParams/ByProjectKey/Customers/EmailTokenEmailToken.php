@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\Customers;
 
-final class EmailTokenEmailToken extends \Dmorenof\SdkRuntime\DTO
+final class EmailTokenEmailToken extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'emailToken',

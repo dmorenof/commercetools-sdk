@@ -11,7 +11,7 @@ namespace CommercetoolsSDK\DTOs\Price;
  * A Price tier is applied for the entire quantity of a Product Variant put as [LineItem](ctp:api:type:LineItem) in a Cart as soon as the minimum quantity for the Price tier is reached.
  * The Price tier is applied per Line Item of the Product Variant. If, for example, the same Product Variant appears in the same Cart as several Line Items, (what can be achieved by different values of a Custom Field on the Line Items) for each Line Item the minimum quantity must be reached to get the Price tier.
  */
-final class Tier extends \Dmorenof\SdkRuntime\DTO
+final class Tier extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'minimumQuantity',

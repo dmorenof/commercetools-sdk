@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\GetParams\ByProjectKey\InStore\KeyStoreKey\ShoppingLists;
 
-final class KeyKey extends \Dmorenof\SdkRuntime\DTO
+final class KeyKey extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

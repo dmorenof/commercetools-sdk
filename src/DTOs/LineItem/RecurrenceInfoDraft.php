@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\LineItem;
 /**
  * Information about recurring orders and frequencies.
  */
-final class RecurrenceInfoDraft extends \Dmorenof\SdkRuntime\DTO
+final class RecurrenceInfoDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'priceSelectionMode',

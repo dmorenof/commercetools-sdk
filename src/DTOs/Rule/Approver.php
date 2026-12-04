@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Rule;
 
-final class Approver extends \Dmorenof\SdkRuntime\DTO
+final class Approver extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'associateRole',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Payment;
 
-final class MethodDraft extends \Dmorenof\SdkRuntime\DTO
+final class MethodDraft extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'default' => 'default_',

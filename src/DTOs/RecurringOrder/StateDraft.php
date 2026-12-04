@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\RecurringOrder;
 /**
  * Defines the new state for the Recurring Order—for possible values, see [RecurringOrderActive](ctp:api:type:RecurringOrderActive), [RecurringOrderPaused](ctp:api:type:RecurringOrderPaused), [RecurringOrderExpired](ctp:api:type:RecurringOrderExpired), and [RecurringOrderCanceled](ctp:api:type:RecurringOrderCanceled).
  */
-class StateDraft extends \Dmorenof\SdkRuntime\DTO
+class StateDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

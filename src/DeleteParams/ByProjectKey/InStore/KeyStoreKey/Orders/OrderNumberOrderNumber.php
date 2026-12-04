@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DeleteParams\ByProjectKey\InStore\KeyStoreKey\Orders;
 
-final class OrderNumberOrderNumber extends \Dmorenof\SdkRuntime\DTO
+final class OrderNumberOrderNumber extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'version',

@@ -8,7 +8,7 @@ namespace CommercetoolsSDK\DTOs\Variant;
  * Identifies a single Variant to be updated in a bulk update request.
  * Provide either `id` or `key` to identify the Variant.
  */
-final class BulkUpdateItem extends \Dmorenof\SdkRuntime\DTO
+final class BulkUpdateItem extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier of the Variant to update. Either `id` or `key` must be provided.

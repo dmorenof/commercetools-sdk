@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * A KeyReference represents a loose reference to another resource in the same Project identified by the resource's `key` field. If available, the `key` is immutable and mandatory. KeyReferences do not support [Reference Expansion](/general-concepts#reference-expansion).
  */
-final class KeyReference extends \Dmorenof\SdkRuntime\DTO
+final class KeyReference extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\RecurringOrder\PagedQuery;
 /**
  * [PagedQueryResult](/api/general-concepts#pagedqueryresult) with `results` containing an array of [RecurringOrder](ctp:api:type:RecurringOrder).
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

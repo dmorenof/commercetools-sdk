@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Customer\Search;
 
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'limit' => [
@@ -50,7 +50,7 @@ final class Request extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'limit' => is_int($value) ? $this->limit = $value : parent::assignMember($name, $value),
             'offset' => is_int($value) ? $this->offset = $value : parent::assignMember($name, $value),
-            'sort' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sort = new \CommercetoolsSDK\Collections\BusinessUnit\Search\Request\SortCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Search\Sorting::class)) : parent::assignMember($name, $value),
+            'sort' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sort = new \CommercetoolsSDK\Collections\BusinessUnit\Search\Request\SortCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Search\Sorting::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

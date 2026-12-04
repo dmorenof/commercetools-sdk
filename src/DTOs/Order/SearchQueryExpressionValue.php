@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Order;
 
-class SearchQueryExpressionValue extends \Dmorenof\SdkRuntime\DTO
+class SearchQueryExpressionValue extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'field',

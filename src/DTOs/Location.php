@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * A geographical location representing a country and optionally a state within this country.  A location can only be assigned to one Zone.
  */
-final class Location extends \Dmorenof\SdkRuntime\DTO
+final class Location extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

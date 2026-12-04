@@ -8,7 +8,7 @@ namespace CommercetoolsSDK\DTOs\Variant;
  * Represents the result of a single Variant update within a bulk update request.
  * Use `status` to determine whether the update succeeded or failed.
  */
-class BulkUpdateResult extends \Dmorenof\SdkRuntime\DTO
+class BulkUpdateResult extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

@@ -63,7 +63,7 @@ final class TermFacetResult extends \CommercetoolsSDK\DTOs\Facet\Result
             'dataType' => is_string($value) ? $this->dataType = \CommercetoolsSDK\Enums\TermFacetResultType::from($value) : parent::assignMember($name, $value),
             'missing' => is_int($value) ? $this->missing = $value : parent::assignMember($name, $value),
             'other' => is_int($value) ? $this->other = $value : parent::assignMember($name, $value),
-            'terms' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->terms = new \CommercetoolsSDK\Collections\TermFacetResult\TermsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Facet\Term::class)) : parent::assignMember($name, $value),
+            'terms' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->terms = new \CommercetoolsSDK\Collections\TermFacetResult\TermsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Facet\Term::class)) : parent::assignMember($name, $value),
             'total' => is_int($value) ? $this->total = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Product;
 /**
  * The same rules for `name` and `value` apply as for [Attribute](ctp:api:type:Attribute) in Product Variants.
  */
-final class TailoringAttribute extends \Dmorenof\SdkRuntime\DTO
+final class TailoringAttribute extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

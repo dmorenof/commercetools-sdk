@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\Attribute;
 /**
  * A plain enum value must be unique within the enum, else a [DuplicateEnumValues](ctp:api:type:DuplicateEnumValuesError) error is returned.
  */
-final class PlainEnumValue extends \Dmorenof\SdkRuntime\DTO
+final class PlainEnumValue extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

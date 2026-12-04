@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Share of the Order total that a [RecurringPaymentAllocation](ctp:api:type:RecurringPaymentAllocation) covers.
  */
-class Allocation extends \Dmorenof\SdkRuntime\DTO
+class Allocation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

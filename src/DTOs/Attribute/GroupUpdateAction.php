@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\DTOs\Attribute;
 
-class GroupUpdateAction extends \Dmorenof\SdkRuntime\DTO
+class GroupUpdateAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

@@ -8,7 +8,7 @@ namespace CommercetoolsSDK\DTOs\LineItem;
  * For Product Variant identification, either the `productId` and `variantId`, or `sku` must be provided.
  * Product Attributes are merged with Variant Attributes to ensure the full Attribute context of the Product Variant.
  */
-final class Draft extends \Dmorenof\SdkRuntime\DTO
+final class Draft extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'key' => [
@@ -78,7 +78,7 @@ final class Draft extends \Dmorenof\SdkRuntime\DTO
             'externalTotalPrice' => $value instanceof \stdClass ? $this->externalTotalPrice = new \CommercetoolsSDK\DTOs\External\LineItemTotalPrice($value) : parent::assignMember($name, $value),
             'inventoryMode' => is_string($value) ? $this->inventoryMode = \CommercetoolsSDK\Enums\InventoryMode::from($value) : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
-            'perMethodExternalTaxRate' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->perMethodExternalTaxRate = new \CommercetoolsSDK\Collections\Cart\AddLineItemAction\TaxRateCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Method\ExternalTaxRateDraft::class)) : parent::assignMember($name, $value),
+            'perMethodExternalTaxRate' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->perMethodExternalTaxRate = new \CommercetoolsSDK\Collections\Cart\AddLineItemAction\TaxRateCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CommercetoolsSDK\DTOs\Method\ExternalTaxRateDraft::class)) : parent::assignMember($name, $value),
             'productId' => is_string($value) ? $this->productId = $value : parent::assignMember($name, $value),
             'quantity' => is_int($value) ? $this->quantity = $value : parent::assignMember($name, $value),
             'recurrenceInfo' => $value instanceof \stdClass ? $this->recurrenceInfo = new \CommercetoolsSDK\DTOs\LineItem\RecurrenceInfoDraft($value) : parent::assignMember($name, $value),

@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs;
 /**
  * Holds the configuration for the [Messages Query](/api/projects/messages) feature for the Project.
  */
-final class MessagesConfiguration extends \Dmorenof\SdkRuntime\DTO
+final class MessagesConfiguration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

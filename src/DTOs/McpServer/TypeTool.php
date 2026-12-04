@@ -7,7 +7,7 @@ namespace CommercetoolsSDK\DTOs\McpServer;
 /**
  * Describes a single tool available for an MCP Server type and major version.
  */
-final class TypeTool extends \Dmorenof\SdkRuntime\DTO
+final class TypeTool extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

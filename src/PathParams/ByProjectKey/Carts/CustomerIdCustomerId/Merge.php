@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CommercetoolsSDK\PathParams\ByProjectKey\Carts\CustomerIdCustomerId;
 
-final class Merge extends \Dmorenof\SdkRuntime\DTO
+final class Merge extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customerId',

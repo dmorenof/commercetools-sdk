@@ -10,7 +10,7 @@ namespace CommercetoolsSDK\DTOs;
  * - To set money in cent precision, use [Money](ctp:api:type:Money).
  * - To set money in high precision, use [HighPrecisionMoneyDraft](ctp:api:type:HighPrecisionMoneyDraft).
  */
-final class TypedMoneyDraft extends \Dmorenof\SdkRuntime\DTO
+final class TypedMoneyDraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currencyCode',

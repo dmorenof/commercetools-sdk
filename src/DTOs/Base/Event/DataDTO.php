@@ -7,6 +7,6 @@ namespace CommercetoolsSDK\DTOs\Base\Event;
 /**
  * An object containing details related to the Event.
  */
-final class DataDTO extends \Dmorenof\SdkRuntime\DTO
+final class DataDTO extends \SDKGenerator\Runtime\DTO
 {
 }
