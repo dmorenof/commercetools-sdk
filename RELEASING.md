@@ -16,10 +16,18 @@
 ## Regenerating
 
 ```bash
-git clone https://github.com/commercetools/commercetools-api-reference ct && git -C ct checkout d1c4ba502fa48a85541699c69bed84a973800c21
-git clone https://github.com/sdk-generator/sdk-generator && (cd sdk-generator && composer install)
+git clone https://github.com/commercetools/commercetools-api-reference ct && git -C ct checkout d77630ebeffc5fce15e4629c72deb3fbe6f80803
+git clone https://github.com/sdk-generator/sdk-generator && (cd sdk-generator && git checkout b52987925315e2baafa3585b2605e5f34df0748e && composer install)
 php -d memory_limit=-1 sdk-generator/bin/generate-sdk.php --skip-unsupported ct/api-specs/api/api.raml build CommercetoolsSDK sdk-generator/commercetools-sdk
-rm -rf src && cp -r build/src src
+python3 - <<'PYCODE'
+from pathlib import Path
+for f in Path("build/src").rglob("*.php"):
+    original = f.read_bytes()
+    migrated = original.replace(br"Dmorenof\SdkRuntime", br"SDKGenerator\Runtime")
+    migrated = migrated.replace(br"Dmorenof\\SdkRuntime", br"SDKGenerator\\Runtime")
+    f.write_bytes(migrated)
+PYCODE
+# Review the generated diff, preserving custom files and checking for unintended removals.
 ```
 
 ## Publishing

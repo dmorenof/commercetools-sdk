@@ -17,7 +17,7 @@ Products, product projections, categories, carts, orders, payments, customers, d
 - **Polymorphism kept.** RAML `discriminator`s (update actions, messages, price modes...) become discriminated models: the SDK reads each object as its own subtype.
 - **OAuth 2.0 client credentials built in.** Give the API client's id and secret; the runtime fetches, caches and renews the token.
 - **Generated from commercetools' published RAML, never edited by hand.** `src/` is produced by [sdk-generator](https://github.com/sdk-generator/sdk-generator) from the RAML 1.0 API reference described in [contract/SOURCE.md](contract/SOURCE.md), on top of the shared [sdk-runtime](https://github.com/sdk-generator/sdk-runtime): when the source changes you regenerate, you do not patch.
-- **Typed end to end.** 828 operations and 3555 typed request, answer and model classes. A request is a model whose fields are checked where you assign them (PHP 8.4 property hooks); an answer is a model; a list is a typed collection. PHPStan at the maximum level reports no error on the whole SDK.
+- **Typed end to end.** 829 operations and thousands of typed request, answer and model classes. A request is a model whose fields are checked where you assign them (PHP 8.4 property hooks); an answer is a model; a list is a typed collection. PHPStan at the maximum level reports no error on the whole SDK.
 - **One way to fail.** An HTTP answer the contract does not declare as success is an `ApiException` that keeps the raw response and, when the API documents it, the decoded error as a model. Network failures keep their own type.
 - **Production controls included.** PSR-18 HTTP client (Guzzle by default), timeouts (30 s / 10 s by default), retries with `Retry-After`, redirect policy, middleware and per-environment servers, all in one `Configuration` object.
 
@@ -60,11 +60,11 @@ The same example is in [examples/quickstart.php](examples/quickstart.php). Every
 
 ## What it covers
 
-828 operations. The biggest areas:
+829 operations. The biggest areas:
 
 | Area | Operations |
 | --- | --- |
-| `{projectKey}` | 828 |
+| `{projectKey}` | 829 |
 
 **Left out (5 operations):** the four image uploads (`POST .../images` of products, variants and in-store product tailoring: a binary body with several possible image types that the runtime does not send yet) and the form-encoded variant of the product projection search (`POST /{projectKey}/product-projections/search`, marked deprecated in the reference; the `GET` search is in the SDK). The generator lists them when it runs with `--skip-unsupported`.
 
