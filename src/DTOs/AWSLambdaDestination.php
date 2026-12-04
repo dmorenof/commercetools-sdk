@@ -17,7 +17,7 @@ final class AWSLambdaDestination extends \CommercetoolsSDK\DTOs\Extension\Destin
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
     /**
-     * Partially hidden on retrieval for security reasons.
+     * AWS access key ID.
      */
     public string $accessKey;
     /**

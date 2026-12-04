@@ -1,5 +1,8 @@
 # Changelog
 
+## [Unreleased]
+
+- Regenerated against upstream RAML revision `d77630e`. Adds validation of extension drafts without creating an extension (requires `manage_extensions`); no operations were removed. The existing five unsupported operations remain out of scope.
 ## [0.2.0] — 2026-12-04
 
 **Breaking: the runtime namespace is now `SDKGenerator\Runtime`** (it was `Dmorenof\SdkRuntime`). Requires `sdk-generator/sdk-runtime` `^2.0.0`. The SDK's own namespace (`CommercetoolsSDK\`) and its classes are unchanged, so code that only uses them keeps working. Code that names runtime classes directly (for example `ApiException`, `Security\SecurityCredentials` or `Transport\RetryPolicy`) changes `Dmorenof\SdkRuntime\` to `SDKGenerator\Runtime\`. No behavior change. `src/` is the same code with the new runtime namespace. It was generated before sdk-generator 1.19.0, so regenerating it with sdk-generator 2.0.0 would also switch its unions to marks (the 1.19.0 change); that is left for a separate release.
